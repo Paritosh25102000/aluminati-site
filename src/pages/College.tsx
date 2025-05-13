@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -6,77 +5,50 @@ import AlumniCard from '../components/AlumniCard';
 
 // Mock data - in a real app this would come from an API or database
 const collegeData = {
-  harvard: {
-    name: 'Harvard University',
+  iimb: {
+    name: 'Indian Institute of Management Bangalore',
     alumni: [
       {
-        id: 'harvard-1',
-        name: 'Alexandra Wells',
+        id: 'iimb-1',
+        name: 'Akansha Chachra',
         photo: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'Harvard',
-        role: 'Investment Banker',
+        college: 'IIMB',
+        role: 'Product Manager',
         pdfPages: [
-          `<h2>Alexandra Wells</h2>
-          <p>Class of 2018</p>
-          <p>Alexandra graduated with honors from Harvard Business School. During her time at Harvard, she was the president of the Finance Club and interned at Goldman Sachs.</p>`,
+          `<h2>Akansha Chachra</h2>
+          <p>Class of 2020</p>
+          <p>Akansha graduated with honors from IIM Bangalore. During her time at IIMB, she was the president of the Marketing Club and interned at Unilever.</p>`,
           `<h2>Career Trajectory</h2>
-          <p>After graduation, Alexandra joined Morgan Stanley as an Investment Banking Analyst. Within three years, she was promoted to Associate and now manages a team of analysts.</p>`,
+          <p>After graduation, Akansha joined Amazon as a Product Manager. Within two years, she was promoted to Senior PM and now manages a team working on customer experience initiatives.</p>`,
           `<h2>Key Achievements</h2>
           <ul>
-            <li>Helped secure over $2 billion in deals</li>
-            <li>Named "Rising Star" by Financial Times in 2021</li>
-            <li>Mentors 5 junior analysts annually</li>
+            <li>Led product development for features used by millions of customers</li>
+            <li>Named "Rising Star" by Business Today in 2023</li>
+            <li>Mentors 3 junior product managers annually</li>
           </ul>`
         ]
       },
+    ]
+  },
+  iimv: {
+    name: 'Indian Institute of Management Visakhapatnam',
+    alumni: [
       {
-        id: 'harvard-2',
-        name: 'Marcus Chen',
-        photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'Harvard',
-        role: 'Tech Entrepreneur',
-        pdfPages: [
-          `<h2>Marcus Chen</h2>
-          <p>Class of 2015</p>
-          <p>Marcus studied Computer Science at Harvard. He was known for creating apps that gained popularity across campus.</p>`,
-          `<h2>Entrepreneurial Journey</h2>
-          <p>After Harvard, Marcus founded CloudSync, a data synchronization platform that was acquired by Microsoft for $50 million in 2020.</p>`,
-          `<h2>Innovation Philosophy</h2>
-          <p>"Build products that solve real problems, not ones that sound impressive at dinner parties." This approach has guided his successful exits from three tech startups.</p>`
-        ]
-      },
-      {
-        id: 'harvard-3',
-        name: 'Sophia Rodriguez',
+        id: 'iimv-1',
+        name: 'Tammanna Mankotia',
         photo: 'https://images.unsplash.com/photo-1527576539890-dfa815648363?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'Harvard',
-        role: 'Public Policy Director',
+        college: 'IIMV',
+        role: 'Strategy Consultant',
         pdfPages: [
-          `<h2>Sophia Rodriguez</h2>
-          <p>Class of 2012</p>
-          <p>Sophia studied Government and Economics at Harvard, where she led the Model UN team to international championships.</p>`,
-          `<h2>Public Service</h2>
-          <p>After graduation, Sophia worked on Capitol Hill as a legislative aide before joining the Department of State. She now serves as the Director of Public Policy at a leading think tank.</p>`,
-          `<h2>Research Focus</h2>
-          <p>Sophia's research on economic policy in developing nations has influenced international aid programs and been cited in UN publications.</p>`
+          `<h2>Tammanna Mankotia</h2>
+          <p>Class of 2019</p>
+          <p>Tammanna graduated from IIM Visakhapatnam with a focus on Strategic Management. She was a key member of the Consulting Club during her MBA.</p>`,
+          `<h2>Professional Experience</h2>
+          <p>Tammanna joined McKinsey & Company post-MBA and has worked on strategic initiatives for clients across FMCG, Telecom, and Healthcare sectors.</p>`,
+          `<h2>Notable Projects</h2>
+          <p>Led a digital transformation project for a leading telecom provider that resulted in 35% improvement in customer retention and 20% increase in digital adoption.</p>`
         ]
       },
-      {
-        id: 'harvard-4',
-        name: 'James Wilson',
-        photo: 'https://images.unsplash.com/photo-1452960962994-acf4fd70b632?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'Harvard',
-        role: 'Neurosurgeon',
-        pdfPages: [
-          `<h2>James Wilson</h2>
-          <p>Class of 2008</p>
-          <p>James graduated from Harvard Medical School with distinction. His research on neural pathways earned him the Richman Fellowship.</p>`,
-          `<h2>Medical Career</h2>
-          <p>Dr. Wilson completed his residency at Johns Hopkins before joining Massachusetts General Hospital, where he specializes in pediatric neurosurgery.</p>`,
-          `<h2>Medical Innovations</h2>
-          <p>James developed a minimally invasive technique for treating intracranial pressure in children that has reduced recovery time by 40% and is now used in hospitals worldwide.</p>`
-        ]
-      }
     ]
   },
   iiml: {
@@ -84,39 +56,170 @@ const collegeData = {
     alumni: [
       {
         id: 'iiml-1',
-        name: 'Rajiv Mehta',
-        photo: 'https://images.unsplash.com/photo-1527576539890-dfa815648363?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        name: 'Tanya Bahl',
+        photo: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
         college: 'IIML',
         role: 'Management Trainee',
         pdfPages: [
-          `<h2>Rajiv Mehta</h2>
+          `<h2>Tanya Bahl</h2>
           <p>Class of 2022</p>
-          <p>Rajiv graduated from IIM Lucknow with a specialization in Marketing and Finance. He was an active member of the Marketing Club.</p>`,
+          <p>Tanya graduated from IIM Lucknow with a specialization in Marketing and Finance. She was an active member of the Marketing Club.</p>`,
           `<h2>Professional Journey</h2>
-          <p>After graduation, Rajiv joined Hindustan Unilever as a Management Trainee. He has been working on strategic brand initiatives across multiple product categories.</p>`,
+          <p>After graduation, Tanya joined Hindustan Unilever as a Management Trainee. She has been working on strategic brand initiatives across multiple product categories.</p>`,
           `<h2>Notable Projects</h2>
-          <p>Rajiv led a successful market penetration strategy for rural India, increasing product adoption by 27% in targeted regions within six months.</p>`
+          <p>Tanya led a successful market penetration strategy for rural India, increasing product adoption by 27% in targeted regions within six months.</p>`
         ]
       },
+    ]
+  },
+  spjimr: {
+    name: 'S.P. Jain Institute of Management and Research',
+    alumni: [
       {
-        id: 'iiml-2',
-        name: 'Priya Sharma',
-        photo: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'IIML',
-        role: 'Investment Analyst',
+        id: 'spjimr-1',
+        name: 'Prince Bothara',
+        photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        college: 'SPJIMR',
+        role: 'Fintech Entrepreneur',
         pdfPages: [
-          `<h2>Priya Sharma</h2>
-          <p>Class of 2019</p>
-          <p>Priya was a gold medalist at IIM Lucknow, specializing in Finance. She represented the institute in multiple case competitions.</p>`,
+          `<h2>Prince Bothara</h2>
+          <p>Class of 2017</p>
+          <p>Prince graduated from SPJIMR with a focus on Entrepreneurship and Finance. He was known for his innovative ideas during his time at the institute.</p>`,
+          `<h2>Entrepreneurial Journey</h2>
+          <p>After SPJIMR, Prince founded FinEdge, a fintech platform that simplifies investments for young professionals. The company raised $3M in Series A funding in 2021.</p>`,
+          `<h2>Vision & Impact</h2>
+          <p>"Financial literacy shouldn't be a privilege. We're making it accessible to everyone." His platform now serves over 200,000 users across India.</p>`
+        ]
+      },
+    ]
+  },
+  nit: {
+    name: 'National Institute of Technology',
+    alumni: [
+      {
+        id: 'nit-1',
+        name: 'Kedar Joshi',
+        photo: 'https://images.unsplash.com/photo-1452960962994-acf4fd70b632?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        college: 'NIT',
+        role: 'Software Engineer',
+        pdfPages: [
+          `<h2>Kedar Joshi</h2>
+          <p>Class of 2018</p>
+          <p>Kedar graduated from NIT with a degree in Computer Science. He was a top performer and led the college's coding team to national championships.</p>`,
+          `<h2>Technical Career</h2>
+          <p>After graduation, Kedar joined Google as a Software Engineer. He has contributed to key projects including the development of Google Cloud infrastructure components.</p>`,
+          `<h2>Technical Innovations</h2>
+          <p>Kedar developed an open-source library for distributed computing that has been adopted by several major tech companies and has over 5,000 stars on GitHub.</p>`
+        ]
+      },
+    ]
+  },
+  // Keep data for other colleges with default alumni
+  iima: {
+    name: 'Indian Institute of Management Ahmedabad',
+    alumni: [
+      {
+        id: 'iima-1',
+        name: 'Vikram Mehta',
+        photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        college: 'IIMA',
+        role: 'Investment Banker',
+        pdfPages: [
+          `<h2>Vikram Mehta</h2>
+          <p>Class of 2015</p>
+          <p>Vikram graduated from IIM Ahmedabad with specialization in Finance. He was a gold medalist of his batch.</p>`,
           `<h2>Career Path</h2>
-          <p>Priya joined Goldman Sachs after graduation and has quickly risen to become an Investment Analyst focusing on emerging markets.</p>`,
-          `<h2>Investment Philosophy</h2>
-          <p>"Look beyond the numbers and understand the narrative behind each business." This approach has helped her identify several high-growth opportunities before they became mainstream.</p>`
+          <p>After IIMA, Vikram joined Goldman Sachs and has risen to become a Vice President in the Investment Banking Division.</p>`,
+          `<h2>Notable Deals</h2>
+          <p>Vikram has worked on several high-profile merger and acquisition deals in the technology sector with a combined value of over $5 billion.</p>`
         ]
       }
     ]
   },
-  // Add more colleges as needed
+  mdi: {
+    name: 'Management Development Institute',
+    alumni: [
+      {
+        id: 'mdi-1',
+        name: 'Neha Sharma',
+        photo: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        college: 'MDI',
+        role: 'Marketing Director',
+        pdfPages: [
+          `<h2>Neha Sharma</h2>
+          <p>Class of 2016</p>
+          <p>Neha graduated from MDI Gurgaon with a focus on Marketing. She was an active participant in various marketing competitions.</p>`,
+          `<h2>Professional Growth</h2>
+          <p>Neha joined Procter & Gamble after MDI and has progressed to become a Marketing Director for their haircare product line in South Asia.</p>`,
+          `<h2>Brand Impact</h2>
+          <p>Under Neha's leadership, the haircare division achieved 40% growth in a highly competitive market through innovative digital marketing strategies.</p>`
+        ]
+      }
+    ]
+  },
+  xlri: {
+    name: 'Xavier School of Management',
+    alumni: [
+      {
+        id: 'xlri-1',
+        name: 'Rajesh Kumar',
+        photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        college: 'XLRI',
+        role: 'HR Director',
+        pdfPages: [
+          `<h2>Rajesh Kumar</h2>
+          <p>Class of 2014</p>
+          <p>Rajesh specialized in Human Resources at XLRI Jamshedpur and was the coordinator of the HR conclave.</p>`,
+          `<h2>Career Highlights</h2>
+          <p>Rajesh has worked with companies like Microsoft and Adobe, and is currently the HR Director at Deloitte India.</p>`,
+          `<h2>HR Innovations</h2>
+          <p>He pioneered an AI-driven recruitment process that reduced hiring time by 60% while improving candidate quality and satisfaction scores.</p>`
+        ]
+      }
+    ]
+  },
+  iit: {
+    name: 'Indian Institute of Technology',
+    alumni: [
+      {
+        id: 'iit-1',
+        name: 'Arjun Reddy',
+        photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        college: 'IIT',
+        role: 'Robotics Engineer',
+        pdfPages: [
+          `<h2>Arjun Reddy</h2>
+          <p>Class of 2019</p>
+          <p>Arjun graduated from IIT with a degree in Mechanical Engineering and a minor in Computer Science.</p>`,
+          `<h2>Technical Career</h2>
+          <p>Arjun works at Boston Dynamics, where he contributes to the development of advanced robotic systems.</p>`,
+          `<h2>Research & Innovation</h2>
+          <p>His work on adaptive motion algorithms for bipedal robots has been published in leading robotics journals and presented at ICRA.</p>`
+        ]
+      }
+    ]
+  },
+  bits: {
+    name: 'Birla Institute of Technology and Science',
+    alumni: [
+      {
+        id: 'bits-1',
+        name: 'Preeti Malhotra',
+        photo: 'https://images.unsplash.com/photo-1527576539890-dfa815648363?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        college: 'BITS',
+        role: 'Data Scientist',
+        pdfPages: [
+          `<h2>Preeti Malhotra</h2>
+          <p>Class of 2020</p>
+          <p>Preeti graduated from BITS Pilani with dual degrees in Computer Science and Mathematics.</p>`,
+          `<h2>Professional Path</h2>
+          <p>After BITS, Preeti joined Microsoft's AI research team where she works on developing machine learning models for language understanding.</p>`,
+          `<h2>Research Contributions</h2>
+          <p>Her work on efficient transformer models for low-resource languages has been implemented in Microsoft Translator, benefiting millions of users worldwide.</p>`
+        ]
+      }
+    ]
+  }
 };
 
 const College: React.FC = () => {
