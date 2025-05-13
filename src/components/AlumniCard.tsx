@@ -30,7 +30,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({ id, name, photo, college, role,
             <img 
               src={photo} 
               alt={name} 
-              className="w-full h-full object-cover grayscale"
+              className="w-full h-full object-cover grayscale hover:grayscale-[85%] transition-all duration-300"
             />
           </div>
           <h3 className="text-xl font-serif mt-auto">{name}</h3>

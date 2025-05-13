@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -11,7 +12,7 @@ const collegeData = {
       {
         id: 'iimb-1',
         name: 'Akansha Chachra',
-        photo: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        photo: '/lovable-uploads/dc0a9b09-2543-47f8-9493-9707ac8855bb.png',
         college: 'IIMB',
         role: 'Product Manager',
         pdfPages: [
@@ -36,7 +37,7 @@ const collegeData = {
       {
         id: 'iimv-1',
         name: 'Tammanna Mankotia',
-        photo: 'https://images.unsplash.com/photo-1527576539890-dfa815648363?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        photo: '/lovable-uploads/fd250d36-121a-419a-a774-178a22bf836b.png',
         college: 'IIMV',
         role: 'Strategy Consultant',
         pdfPages: [
@@ -57,7 +58,7 @@ const collegeData = {
       {
         id: 'iiml-1',
         name: 'Tanya Bahl',
-        photo: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+        photo: '/lovable-uploads/b8d600e3-e7fa-422d-bc8b-ee96ec6ffe8a.png',
         college: 'IIML',
         role: 'Management Trainee',
         pdfPages: [
