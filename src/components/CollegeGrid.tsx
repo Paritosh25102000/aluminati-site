@@ -9,18 +9,16 @@ interface College {
 }
 
 const colleges: College[] = [
-  { id: 'harvard', name: 'Harvard University', shortName: 'Harvard' },
-  { id: 'stanford', name: 'Stanford University', shortName: 'Stanford' },
-  { id: 'mit', name: 'Massachusetts Institute of Technology', shortName: 'MIT' },
-  { id: 'yale', name: 'Yale University', shortName: 'Yale' },
-  { id: 'princeton', name: 'Princeton University', shortName: 'Princeton' },
-  { id: 'oxford', name: 'University of Oxford', shortName: 'Oxford' },
-  { id: 'cambridge', name: 'University of Cambridge', shortName: 'Cambridge' },
-  { id: 'columbia', name: 'Columbia University', shortName: 'Columbia' },
+  { id: 'iimb', name: 'Indian Institute of Management Bangalore', shortName: 'IIMB' },
   { id: 'iiml', name: 'Indian Institute of Management Lucknow', shortName: 'IIML' },
-  { id: 'iitb', name: 'Indian Institute of Technology Bombay', shortName: 'IIT Bombay' },
-  { id: 'iitd', name: 'Indian Institute of Technology Delhi', shortName: 'IIT Delhi' },
-  { id: 'lse', name: 'London School of Economics', shortName: 'LSE' },
+  { id: 'iimv', name: 'Indian Institute of Management Visakhapatnam', shortName: 'IIMV' },
+  { id: 'iima', name: 'Indian Institute of Management Ahmedabad', shortName: 'IIMA' },
+  { id: 'spjimr', name: 'S.P. Jain Institute of Management and Research', shortName: 'SPJIMR' },
+  { id: 'mdi', name: 'Management Development Institute', shortName: 'MDI' },
+  { id: 'xlri', name: 'Xavier School of Management', shortName: 'XLRI' },
+  { id: 'nit', name: 'National Institute of Technology', shortName: 'NIT' },
+  { id: 'iit', name: 'Indian Institute of Technology', shortName: 'IIT' },
+  { id: 'bits', name: 'Birla Institute of Technology and Science', shortName: 'BITS' },
 ];
 
 const CollegeGrid: React.FC = () => {
