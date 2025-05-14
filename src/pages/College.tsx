@@ -4,8 +4,28 @@ import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import AlumniCard from '../components/AlumniCard';
 
+// Define the types for our data structure
+interface Alumnus {
+  id: string;
+  name: string;
+  photo: string;
+  college: string;
+  role: string;
+  pdfPages: string[];
+}
+
+interface College {
+  name: string;
+  logo: string; // Make logo required for all colleges
+  alumni: Alumnus[];
+}
+
+type CollegeData = {
+  [key: string]: College;
+};
+
 // Mock data - in a real app this would come from an API or database
-const collegeData = {
+const collegeData: CollegeData = {
   iimb: {
     name: 'Indian Institute of Management Bangalore',
     logo: '/lovable-uploads/IIMB.png',
@@ -78,6 +98,7 @@ const collegeData = {
   },
   spjimr: {
     name: 'S.P. Jain Institute of Management and Research',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/a/a1/SPJIMR_Logo.jpeg',
     alumni: [
       {
         id: 'spjimr-1',
@@ -99,6 +120,7 @@ const collegeData = {
   },
   nit: {
     name: 'National Institute of Technology',
+    logo: 'https://upload.wikimedia.org/wikipedia/en/f/f9/NIT_Trichy_logo.png',
     alumni: [
       {
         id: 'nit-1',
@@ -118,9 +140,9 @@ const collegeData = {
       },
     ]
   },
-  // Keep data for other colleges with default alumni
   iima: {
     name: 'Indian Institute of Management Ahmedabad',
+    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/e/e3/IIM_Ahmedabad_Logo.svg/1200px-IIM_Ahmedabad_Logo.svg.png',
     alumni: [
       {
         id: 'iima-1',
@@ -142,6 +164,7 @@ const collegeData = {
   },
   mdi: {
     name: 'Management Development Institute',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/MDI_logo.png/1200px-MDI_logo.png',
     alumni: [
       {
         id: 'mdi-1',
@@ -163,6 +186,7 @@ const collegeData = {
   },
   xlri: {
     name: 'Xavier School of Management',
+    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/5/56/XLRI_logo.jpg/220px-XLRI_logo.jpg',
     alumni: [
       {
         id: 'xlri-1',
@@ -184,6 +208,7 @@ const collegeData = {
   },
   iit: {
     name: 'Indian Institute of Technology',
+    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/f/fd/Indian_Institute_of_Technology_Delhi_Logo.svg/1200px-Indian_Institute_of_Technology_Delhi_Logo.svg.png',
     alumni: [
       {
         id: 'iit-1',
@@ -205,6 +230,7 @@ const collegeData = {
   },
   bits: {
     name: 'Birla Institute of Technology and Science',
+    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/BITS_Pilani-Logo.svg/1200px-BITS_Pilani-Logo.svg.png',
     alumni: [
       {
         id: 'bits-1',
@@ -228,7 +254,7 @@ const collegeData = {
 
 const College: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const collegeInfo = collegeData[id as keyof typeof collegeData];
+  const collegeInfo = id ? collegeData[id] : undefined;
   
   if (!collegeInfo) {
     return (
