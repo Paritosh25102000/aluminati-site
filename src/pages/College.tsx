@@ -98,7 +98,7 @@ const collegeData: CollegeData = {
   },
   spjimr: {
     name: 'S.P. Jain Institute of Management and Research',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/a/a1/SPJIMR_Logo.jpeg',
+    logo: '/lovable-uploads/SPJIMR.jpg',
     alumni: [
       {
         id: 'spjimr-1',
@@ -120,7 +120,7 @@ const collegeData: CollegeData = {
   },
   nit: {
     name: 'National Institute of Technology',
-    logo: 'https://upload.wikimedia.org/wikipedia/en/f/f9/NIT_Trichy_logo.png',
+    logo: '/lovable-uploads/NIT.png',
     alumni: [
       {
         id: 'nit-1',
@@ -142,7 +142,7 @@ const collegeData: CollegeData = {
   },
   iima: {
     name: 'Indian Institute of Management Ahmedabad',
-    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/e/e3/IIM_Ahmedabad_Logo.svg/1200px-IIM_Ahmedabad_Logo.svg.png',
+    logo: '/lovable-uploads/IIMA.png',
     alumni: [
       {
         id: 'iima-1',
@@ -164,7 +164,7 @@ const collegeData: CollegeData = {
   },
   mdi: {
     name: 'Management Development Institute',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/MDI_logo.png/1200px-MDI_logo.png',
+    logo: '/lovable-uploads/MDI.jpeg',
     alumni: [
       {
         id: 'mdi-1',
@@ -186,7 +186,7 @@ const collegeData: CollegeData = {
   },
   xlri: {
     name: 'Xavier School of Management',
-    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/5/56/XLRI_logo.jpg/220px-XLRI_logo.jpg',
+    logo: '/lovable-uploads/XLRI.jpeg',
     alumni: [
       {
         id: 'xlri-1',
@@ -208,7 +208,7 @@ const collegeData: CollegeData = {
   },
   iit: {
     name: 'Indian Institute of Technology',
-    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/f/fd/Indian_Institute_of_Technology_Delhi_Logo.svg/1200px-Indian_Institute_of_Technology_Delhi_Logo.svg.png',
+    logo: '/lovable-uploads/IIT.png',
     alumni: [
       {
         id: 'iit-1',
@@ -230,7 +230,7 @@ const collegeData: CollegeData = {
   },
   bits: {
     name: 'Birla Institute of Technology and Science',
-    logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/BITS_Pilani-Logo.svg/1200px-BITS_Pilani-Logo.svg.png',
+    logo: '/lovable-uploads/BITS.jpg',
     alumni: [
       {
         id: 'bits-1',

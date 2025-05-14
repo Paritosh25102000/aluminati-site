@@ -6,19 +6,20 @@ interface College {
   id: string;
   name: string;
   shortName: string;
+  logo: string;
 }
 
 const colleges: College[] = [
-  { id: 'iimb', name: 'Indian Institute of Management Bangalore', shortName: 'IIMB' },
-  { id: 'iiml', name: 'Indian Institute of Management Lucknow', shortName: 'IIML' },
-  { id: 'iimv', name: 'Indian Institute of Management Visakhapatnam', shortName: 'IIMV' },
-  { id: 'iima', name: 'Indian Institute of Management Ahmedabad', shortName: 'IIMA' },
-  { id: 'spjimr', name: 'S.P. Jain Institute of Management and Research', shortName: 'SPJIMR' },
-  { id: 'mdi', name: 'Management Development Institute', shortName: 'MDI' },
-  { id: 'xlri', name: 'Xavier School of Management', shortName: 'XLRI' },
-  { id: 'nit', name: 'National Institute of Technology', shortName: 'NIT' },
-  { id: 'iit', name: 'Indian Institute of Technology', shortName: 'IIT' },
-  { id: 'bits', name: 'Birla Institute of Technology and Science', shortName: 'BITS' },
+  { id: 'iimb', name: 'Indian Institute of Management Bangalore', shortName: 'IIMB', logo: '/lovable-uploads/IIMB.png' },
+  { id: 'iiml', name: 'Indian Institute of Management Lucknow', shortName: 'IIML', logo: '/lovable-uploads/IIML.jpeg' },
+  { id: 'iimv', name: 'Indian Institute of Management Visakhapatnam', shortName: 'IIMV', logo: '/lovable-uploads/IIMV.png' },
+  { id: 'iima', name: 'Indian Institute of Management Ahmedabad', shortName: 'IIMA', logo: '/lovable-uploads/IIMA.png' },
+  { id: 'spjimr', name: 'S.P. Jain Institute of Management and Research', shortName: 'SPJIMR', logo: '/lovable-uploads/SPJIMR.jpg' },
+  { id: 'mdi', name: 'Management Development Institute', shortName: 'MDI', logo: '/lovable-uploads/MDI.jpeg' },
+  { id: 'xlri', name: 'Xavier School of Management', shortName: 'XLRI', logo: '/lovable-uploads/XLRI.jpeg' },
+  { id: 'nit', name: 'National Institute of Technology', shortName: 'NIT', logo: '/lovable-uploads/NIT.png' },
+  { id: 'iit', name: 'Indian Institute of Technology', shortName: 'IIT', logo: '/lovable-uploads/IIT.png' },
+  { id: 'bits', name: 'Birla Institute of Technology and Science', shortName: 'BITS', logo: '/lovable-uploads/BITS.jpg' },
 ];
 
 const CollegeGrid: React.FC = () => {
@@ -29,12 +30,21 @@ const CollegeGrid: React.FC = () => {
           <div key={college.id} className="border-b border-gray-200 pb-2">
             <Link 
               to={`/college/${college.id}`} 
-              className="college-link group"
+              className="college-link group flex items-center"
             >
-              <span className="text-xl md:text-2xl font-serif block">{college.shortName}</span>
-              <span className="text-sm text-gray-500 mt-1 block transition-opacity duration-300 opacity-0 group-hover:opacity-100">
-                {college.name}
-              </span>
+              <div className="w-10 h-10 mr-3">
+                <img 
+                  src={college.logo} 
+                  alt={`${college.name} Logo`} 
+                  className="max-w-full max-h-full object-contain grayscale"
+                />
+              </div>
+              <div>
+                <span className="text-xl md:text-2xl font-serif block">{college.shortName}</span>
+                <span className="text-sm text-gray-500 mt-1 block transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+                  {college.name}
+                </span>
+              </div>
             </Link>
           </div>
         ))}
