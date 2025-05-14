@@ -8,6 +8,7 @@ import AlumniCard from '../components/AlumniCard';
 const collegeData = {
   iimb: {
     name: 'Indian Institute of Management Bangalore',
+    logo: '/lovable-uploads/IIMB.png',
     alumni: [
       {
         id: 'iimb-1',
@@ -33,6 +34,7 @@ const collegeData = {
   },
   iimv: {
     name: 'Indian Institute of Management Visakhapatnam',
+    logo: '/lovable-uploads/IIMV.png',
     alumni: [
       {
         id: 'iimv-1',
@@ -54,6 +56,7 @@ const collegeData = {
   },
   iiml: {
     name: 'Indian Institute of Management Lucknow',
+    logo: '/lovable-uploads/IIML.jpeg',
     alumni: [
       {
         id: 'iiml-1',
@@ -246,7 +249,18 @@ const College: React.FC = () => {
       <div className="container-custom py-16">
         <div className="border-b border-gray-200 pb-8 mb-12">
           <Link to="/" className="text-sm uppercase tracking-wider mb-4 inline-block">← Back to colleges</Link>
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif mt-6">{collegeInfo.name}</h1>
+          <div className="flex items-center gap-6 mt-6">
+            {collegeInfo.logo && (
+              <div className="w-24 h-24 flex items-center justify-center">
+                <img 
+                  src={collegeInfo.logo} 
+                  alt={`${collegeInfo.name} Logo`} 
+                  className="max-w-full max-h-full object-contain grayscale"
+                />
+              </div>
+            )}
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif">{collegeInfo.name}</h1>
+          </div>
           <p className="text-gray-500 mt-4 text-lg max-w-2xl">
             Discover the extraordinary alumni who have shaped industries and created lasting impact.
           </p>

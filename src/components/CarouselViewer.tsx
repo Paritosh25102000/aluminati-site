@@ -8,6 +8,8 @@ interface CarouselViewerProps {
 
 const CarouselViewer: React.FC<CarouselViewerProps> = ({ pages }) => {
   const [currentPage, setCurrentPage] = useState(0);
+  const [touchStart, setTouchStart] = useState<number | null>(null);
+  const [touchEnd, setTouchEnd] = useState<number | null>(null);
 
   const handlePrevious = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -19,9 +21,41 @@ const CarouselViewer: React.FC<CarouselViewerProps> = ({ pages }) => {
     setCurrentPage((prev) => (prev < pages.length - 1 ? prev + 1 : prev));
   };
 
+  const handleTouchStart = (e: React.TouchEvent) => {
+    setTouchStart(e.targetTouches[0].clientX);
+  };
+
+  const handleTouchMove = (e: React.TouchEvent) => {
+    setTouchEnd(e.targetTouches[0].clientX);
+  };
+
+  const handleTouchEnd = () => {
+    if (!touchStart || !touchEnd) return;
+    
+    const distance = touchStart - touchEnd;
+    const isSwipeLeft = distance > 50;
+    const isSwipeRight = distance < -50;
+    
+    if (isSwipeLeft && currentPage < pages.length - 1) {
+      setCurrentPage(prev => prev + 1);
+    }
+    
+    if (isSwipeRight && currentPage > 0) {
+      setCurrentPage(prev => prev - 1);
+    }
+    
+    setTouchStart(null);
+    setTouchEnd(null);
+  };
+
   return (
     <div className="h-full relative">
-      <div className="flex h-full overflow-hidden">
+      <div 
+        className="flex h-full overflow-hidden"
+        onTouchStart={handleTouchStart}
+        onTouchMove={handleTouchMove}
+        onTouchEnd={handleTouchEnd}
+      >
         <div 
           className="flex transition-transform duration-500 ease-in-out h-full"
           style={{ transform: `translateX(-${currentPage * 100}%)`, width: `${pages.length * 100}%` }}
@@ -66,6 +100,13 @@ const CarouselViewer: React.FC<CarouselViewerProps> = ({ pages }) => {
       <div className="absolute bottom-4 left-4 bg-white px-2 py-1 text-xs border border-gray-200">
         {currentPage + 1} / {pages.length}
       </div>
+      
+      {/* Swipe indicator */}
+      {currentPage < pages.length - 1 && (
+        <div className="absolute top-1/2 right-4 transform -translate-y-1/2 bg-black bg-opacity-30 text-white p-2 rounded-full animate-pulse">
+          <ChevronRight size={16} />
+        </div>
+      )}
     </div>
   );
 };
