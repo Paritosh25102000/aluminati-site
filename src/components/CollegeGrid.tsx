@@ -32,7 +32,7 @@ const CollegeGrid: React.FC = () => {
               to={`/college/${college.id}`} 
               className="college-link group flex items-center"
             >
-              <div className="w-10 h-10 mr-3">
+              <div className="w-10 h-10 mr-3 flex items-center justify-center">
                 <img 
                   src={college.logo} 
                   alt={`${college.name} Logo`} 

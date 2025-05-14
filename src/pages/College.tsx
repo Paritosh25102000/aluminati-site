@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -16,7 +15,7 @@ interface Alumnus {
 
 interface College {
   name: string;
-  logo: string; // Make logo required for all colleges
+  logo: string;
   alumni: Alumnus[];
 }
 
@@ -33,7 +32,7 @@ const collegeData: CollegeData = {
       {
         id: 'iimb-1',
         name: 'Akansha Chachra',
-        photo: '/lovable-uploads/dc0a9b09-2543-47f8-9493-9707ac8855bb.png',
+        photo: '/lovable-uploads/4f42a3e3-c4b2-4284-b3fa-433c7b04bd5d.png',
         college: 'IIMB',
         role: 'Product Manager',
         pdfPages: [
@@ -59,7 +58,7 @@ const collegeData: CollegeData = {
       {
         id: 'iimv-1',
         name: 'Tammanna Mankotia',
-        photo: '/lovable-uploads/fd250d36-121a-419a-a774-178a22bf836b.png',
+        photo: '/lovable-uploads/0517c383-d482-449f-9cd2-8276be99dd49.png',
         college: 'IIMV',
         role: 'Strategy Consultant',
         pdfPages: [
@@ -81,7 +80,7 @@ const collegeData: CollegeData = {
       {
         id: 'iiml-1',
         name: 'Tanya Bahl',
-        photo: '/lovable-uploads/b8d600e3-e7fa-422d-bc8b-ee96ec6ffe8a.png',
+        photo: '/lovable-uploads/cc0ecc8d-579c-4d8d-a79b-e5f958f80ad4.png',
         college: 'IIML',
         role: 'Management Trainee',
         pdfPages: [
@@ -137,7 +136,7 @@ const collegeData: CollegeData = {
           `<h2>Technical Innovations</h2>
           <p>Kedar developed an open-source library for distributed computing that has been adopted by several major tech companies and has over 5,000 stars on GitHub.</p>`
         ]
-      },
+      }
     ]
   },
   iima: {
