@@ -1,66 +1,70 @@
-
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import AlumniCard from '../components/AlumniCard';
+import { ArrowLeft } from 'lucide-react';
 
-// Define the types for our data structure
+// Import college data
+interface College {
+  id: string;
+  name: string;
+  logo: string;
+  shortName: string;
+  description: string;
+  established: string;
+  location: string;
+  website: string;
+  alumni: Alumnus[];
+}
+
 interface Alumnus {
   id: string;
   name: string;
   photo: string;
-  college: string;
   role: string;
   pdfPages: string[];
 }
 
-interface College {
-  name: string;
-  logo: string;
-  alumni: Alumnus[];
-}
-
-type CollegeData = {
-  [key: string]: College;
-};
-
-// Mock data - in a real app this would come from an API or database
-const collegeData: CollegeData = {
-  iimb: {
+// College data
+const colleges: College[] = [
+  {
+    id: 'iimb',
     name: 'Indian Institute of Management Bangalore',
     logo: '/lovable-uploads/IIMB.png',
+    shortName: 'IIMB',
+    description: 'IIM Bangalore is a public business school located in Bangalore, Karnataka, India. Founded in 1973, it is the third IIM to be established, after IIM Calcutta and IIM Ahmedabad.',
+    established: '1973',
+    location: 'Bangalore, Karnataka',
+    website: 'https://www.iimb.ac.in/',
     alumni: [
       {
         id: 'iimb-1',
         name: 'Akansha Chachra',
         photo: '/lovable-uploads/4f42a3e3-c4b2-4284-b3fa-433c7b04bd5d.png',
-        college: 'IIMB',
         role: 'Product Manager',
         pdfPages: [
-          `<h2>Akansha Chachra</h2>
-          <p>Class of 2020</p>
-          <p>Akansha graduated with honors from IIM Bangalore. During her time at IIMB, she was the president of the Marketing Club and interned at Unilever.</p>`,
-          `<h2>Career Trajectory</h2>
-          <p>After graduation, Akansha joined Amazon as a Product Manager. Within two years, she was promoted to Senior PM and now manages a team working on customer experience initiatives.</p>`,
-          `<h2>Key Achievements</h2>
-          <ul>
-            <li>Led product development for features used by millions of customers</li>
-            <li>Named "Rising Star" by Business Today in 2023</li>
-            <li>Mentors 3 junior product managers annually</li>
-          </ul>`
+          // We'll replace these with actual images in the AlumniCard component
+          '/lovable-uploads/969a824c-fb60-4498-9393-beb78f181d77.png',
+          '/lovable-uploads/a7613b92-49dc-4746-a16a-dcad5692b787.png',
+          '/lovable-uploads/829d5e66-5ccd-4a9a-8637-1dbdb604e7f1.png'
         ]
-      },
+      }
     ]
   },
-  iimv: {
+  {
+    id: 'iimv',
     name: 'Indian Institute of Management Visakhapatnam',
     logo: '/lovable-uploads/IIMV.png',
+    shortName: 'IIMV',
+    description: 'IIM Visakhapatnam is a public business school located in Visakhapatnam, Andhra Pradesh, India. It was established in 2015 as one of the six new IIMs announced under the Union Budget of India.',
+    established: '2015',
+    location: 'Visakhapatnam, Andhra Pradesh',
+    website: 'https://www.iimv.ac.in/',
     alumni: [
       {
         id: 'iimv-1',
         name: 'Tammanna Mankotia',
         photo: '/lovable-uploads/0517c383-d482-449f-9cd2-8276be99dd49.png',
-        college: 'IIMV',
         role: 'Strategy Consultant',
         pdfPages: [
           `<h2>Tammanna Mankotia</h2>
@@ -71,18 +75,23 @@ const collegeData: CollegeData = {
           `<h2>Notable Projects</h2>
           <p>Led a digital transformation project for a leading telecom provider that resulted in 35% improvement in customer retention and 20% increase in digital adoption.</p>`
         ]
-      },
+      }
     ]
   },
-  iiml: {
+  {
+    id: 'iiml',
     name: 'Indian Institute of Management Lucknow',
     logo: '/lovable-uploads/IIML.jpeg',
+    shortName: 'IIML',
+    description: 'IIM Lucknow is a public business school located in Lucknow, Uttar Pradesh, India. It was established in 1984 as the fourth IIM.',
+    established: '1984',
+    location: 'Lucknow, Uttar Pradesh',
+    website: 'https://www.iiml.ac.in/',
     alumni: [
       {
         id: 'iiml-1',
         name: 'Tanya Bahl',
         photo: '/lovable-uploads/cc0ecc8d-579c-4d8d-a79b-e5f958f80ad4.png',
-        college: 'IIML',
         role: 'Management Trainee',
         pdfPages: [
           `<h2>Tanya Bahl</h2>
@@ -93,18 +102,23 @@ const collegeData: CollegeData = {
           `<h2>Notable Projects</h2>
           <p>Tanya led a successful market penetration strategy for rural India, increasing product adoption by 27% in targeted regions within six months.</p>`
         ]
-      },
+      }
     ]
   },
-  spjimr: {
+  {
+    id: 'spjimr',
     name: 'S.P. Jain Institute of Management and Research',
     logo: '/lovable-uploads/SPJIMR.jpg',
+    shortName: 'SPJIMR',
+    description: 'SPJIMR is a private business school located in Mumbai, Maharashtra, India. It was established in 1981 and is consistently ranked among the top business schools in India.',
+    established: '1981',
+    location: 'Mumbai, Maharashtra',
+    website: 'https://www.spjimr.org/',
     alumni: [
       {
         id: 'spjimr-1',
         name: 'Prince Bothara',
         photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'SPJIMR',
         role: 'Fintech Entrepreneur',
         pdfPages: [
           `<h2>Prince Bothara</h2>
@@ -115,18 +129,23 @@ const collegeData: CollegeData = {
           `<h2>Vision & Impact</h2>
           <p>"Financial literacy shouldn't be a privilege. We're making it accessible to everyone." His platform now serves over 200,000 users across India.</p>`
         ]
-      },
+      }
     ]
   },
-  nit: {
+  {
+    id: 'nit',
     name: 'National Institute of Technology',
     logo: '/lovable-uploads/NIT.png',
+    shortName: 'NIT',
+    description: 'NITs are a group of public engineering institutes in India. There are 31 NITs in India, and they are recognized as Institutes of National Importance.',
+    established: 'Varies by NIT',
+    location: 'Various locations across India',
+    website: 'https://www.nits.ac.in/',
     alumni: [
       {
         id: 'nit-1',
         name: 'Kedar Joshi',
         photo: 'https://images.unsplash.com/photo-1452960962994-acf4fd70b632?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'NIT',
         role: 'Software Engineer',
         pdfPages: [
           `<h2>Kedar Joshi</h2>
@@ -140,15 +159,20 @@ const collegeData: CollegeData = {
       }
     ]
   },
-  iima: {
+  {
+    id: 'iima',
     name: 'Indian Institute of Management Ahmedabad',
     logo: '/lovable-uploads/IIMA.png',
+    shortName: 'IIMA',
+    description: 'IIM Ahmedabad is a public business school located in Ahmedabad, Gujarat, India. It was the second IIM to be established, after IIM Calcutta.',
+    established: '1961',
+    location: 'Ahmedabad, Gujarat',
+    website: 'https://www.iima.ac.in/',
     alumni: [
       {
         id: 'iima-1',
         name: 'Vikram Mehta',
         photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'IIMA',
         role: 'Investment Banker',
         pdfPages: [
           `<h2>Vikram Mehta</h2>
@@ -162,15 +186,20 @@ const collegeData: CollegeData = {
       }
     ]
   },
-  mdi: {
+  {
+    id: 'mdi',
     name: 'Management Development Institute',
     logo: '/lovable-uploads/MDI.jpeg',
+    shortName: 'MDI',
+    description: 'MDI Gurgaon is a private business school located in Gurgaon, Haryana, India. Established in 1973, it is one of the top-ranked business schools in India.',
+    established: '1973',
+    location: 'Gurgaon, Haryana',
+    website: 'https://www.mdi.ac.in/',
     alumni: [
       {
         id: 'mdi-1',
         name: 'Neha Sharma',
         photo: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'MDI',
         role: 'Marketing Director',
         pdfPages: [
           `<h2>Neha Sharma</h2>
@@ -184,15 +213,20 @@ const collegeData: CollegeData = {
       }
     ]
   },
-  xlri: {
+  {
+    id: 'xlri',
     name: 'Xavier School of Management',
     logo: '/lovable-uploads/XLRI.jpeg',
+    shortName: 'XLRI',
+    description: 'XLRI Jamshedpur is a private business school located in Jamshedpur, Jharkhand, India. It was founded in 1949 and is the oldest business school in India.',
+    established: '1949',
+    location: 'Jamshedpur, Jharkhand',
+    website: 'https://xlri.ac.in/',
     alumni: [
       {
         id: 'xlri-1',
         name: 'Rajesh Kumar',
         photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'XLRI',
         role: 'HR Director',
         pdfPages: [
           `<h2>Rajesh Kumar</h2>
@@ -206,15 +240,20 @@ const collegeData: CollegeData = {
       }
     ]
   },
-  iit: {
+  {
+    id: 'iit',
     name: 'Indian Institute of Technology',
     logo: '/lovable-uploads/IIT.png',
+    shortName: 'IIT',
+    description: 'IITs are a group of autonomous public engineering institutes in India. There are 23 IITs in India, and they are recognized as Institutes of National Importance.',
+    established: 'Varies by IIT',
+    location: 'Various locations across India',
+    website: 'https://www.iitsystem.ac.in/',
     alumni: [
       {
         id: 'iit-1',
         name: 'Arjun Reddy',
         photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'IIT',
         role: 'Robotics Engineer',
         pdfPages: [
           `<h2>Arjun Reddy</h2>
@@ -228,15 +267,20 @@ const collegeData: CollegeData = {
       }
     ]
   },
-  bits: {
+  {
+    id: 'bits',
     name: 'Birla Institute of Technology and Science',
     logo: '/lovable-uploads/BITS.jpg',
+    shortName: 'BITS',
+    description: 'BITS Pilani is a private engineering and research institute in India. It has campuses in Pilani, Goa, and Hyderabad.',
+    established: '1964',
+    location: 'Pilani, Rajasthan',
+    website: 'https://www.bits-pilani.ac.in/',
     alumni: [
       {
         id: 'bits-1',
         name: 'Preeti Malhotra',
         photo: 'https://images.unsplash.com/photo-1527576539890-dfa815648363?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        college: 'BITS',
         role: 'Data Scientist',
         pdfPages: [
           `<h2>Preeti Malhotra</h2>
@@ -250,62 +294,95 @@ const collegeData: CollegeData = {
       }
     ]
   }
-};
+];
 
 const College: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const collegeInfo = id ? collegeData[id] : undefined;
-  
+  const collegeInfo = colleges.find(college => college.id === id);
+
   if (!collegeInfo) {
     return (
-      <div>
+      <div className="min-h-screen flex flex-col">
         <Navbar />
-        <div className="container-custom py-16">
-          <h1 className="text-3xl font-serif mb-8">College not found</h1>
-          <Link to="/" className="underline">Return to homepage</Link>
+        <div className="container-custom flex-grow flex items-center justify-center">
+          <div className="text-center">
+            <h1 className="text-4xl font-serif mb-6">College Not Found</h1>
+            <p className="mb-8">Sorry, we couldn't find the college you're looking for.</p>
+            <Link to="/" className="inline-flex items-center text-primary hover:underline">
+              <ArrowLeft className="mr-2 h-4 w-4" />
+              Back to Home
+            </Link>
+          </div>
         </div>
       </div>
     );
   }
 
   return (
-    <div>
+    <div className="min-h-screen flex flex-col">
       <Navbar />
       
-      <div className="container-custom py-16">
-        <div className="border-b border-gray-200 pb-8 mb-12">
-          <Link to="/" className="text-sm uppercase tracking-wider mb-4 inline-block">← Back to colleges</Link>
-          <div className="flex items-center gap-6 mt-6">
-            {collegeInfo.logo && (
-              <div className="w-24 h-24 flex items-center justify-center">
-                <img 
-                  src={collegeInfo.logo} 
-                  alt={`${collegeInfo.name} Logo`} 
-                  className="max-w-full max-h-full object-contain grayscale"
-                />
-              </div>
-            )}
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif">{collegeInfo.name}</h1>
+      <div className="container-custom flex-grow">
+        <div className="py-16">
+          <Link to="/" className="inline-flex items-center text-primary hover:underline mb-8">
+            <ArrowLeft className="mr-2 h-4 w-4" />
+            Back to Home
+          </Link>
+          
+          <div className="flex flex-col md:flex-row items-start md:items-center gap-6 mb-12">
+            <div className="w-20 h-20 bg-white rounded-full p-2 shadow-sm flex items-center justify-center">
+              <img 
+                src={collegeInfo.logo} 
+                alt={`${collegeInfo.name} Logo`} 
+                className="max-w-full max-h-full object-contain"
+              />
+            </div>
+            <div>
+              <h1 className="text-4xl md:text-5xl font-serif">{collegeInfo.name}</h1>
+              <p className="text-gray-600 mt-2">{collegeInfo.location}</p>
+            </div>
           </div>
-          <p className="text-gray-500 mt-4 text-lg max-w-2xl">
-            Discover the extraordinary alumni who have shaped industries and created lasting impact.
-          </p>
-        </div>
-        
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-          {collegeInfo.alumni.map((alum) => (
-            <AlumniCard 
-              key={alum.id}
-              id={alum.id}
-              name={alum.name}
-              photo={alum.photo}
-              college={collegeInfo.name}
-              collegeLogo={collegeInfo.logo}
-              collegeShortName={id?.toUpperCase() || ''}
-              role={alum.role}
-              pdfPages={alum.pdfPages}
-            />
-          ))}
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+            <div>
+              <h2 className="text-2xl font-serif mb-4">About</h2>
+              <p className="text-gray-700 mb-6">{collegeInfo.description}</p>
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <h3 className="text-sm font-medium text-gray-500">Established</h3>
+                  <p>{collegeInfo.established}</p>
+                </div>
+                <div>
+                  <h3 className="text-sm font-medium text-gray-500">Website</h3>
+                  <a 
+                    href={collegeInfo.website} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-primary hover:underline"
+                  >
+                    Visit Website
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <h2 className="text-2xl font-serif mb-8">Notable Alumni</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            {collegeInfo.alumni.map(alum => (
+              <AlumniCard 
+                key={alum.id}
+                id={alum.id}
+                name={alum.name}
+                photo={alum.photo}
+                college={collegeInfo.name}
+                collegeLogo={collegeInfo.logo}
+                collegeShortName={id?.toUpperCase() || ''}
+                role={alum.role}
+                pdfPages={alum.pdfPages}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </div>
