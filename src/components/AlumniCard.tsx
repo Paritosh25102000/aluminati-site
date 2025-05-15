@@ -27,15 +27,27 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
 }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
-  // For testing, we'll use the 3 provided images for Akansha
-  // In a real application, these would be provided by the parent component
-  const alumImages = id === 'iimb-1' 
-    ? [
+  // Map specific alumni to their images
+  const getAlumImages = (id: string) => {
+    if (id === 'iimb-1') {
+      return [
         '/lovable-uploads/969a824c-fb60-4498-9393-beb78f181d77.png',
         '/lovable-uploads/a7613b92-49dc-4746-a16a-dcad5692b787.png',
         '/lovable-uploads/829d5e66-5ccd-4a9a-8637-1dbdb604e7f1.png'
-      ] 
-    : pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`); // Placeholder images for other alumni
+      ];
+    } else if (id === 'iimv-1') {
+      return [
+        '/lovable-uploads/c54040a0-0158-49ff-b6f5-fb44a55c086d.png',
+        '/lovable-uploads/961a3fbb-61f6-40f1-b4dc-6e377a279714.png',
+        '/lovable-uploads/e1632172-fa6e-4ced-bad6-869fc5f09bb6.png'
+      ];
+    } else {
+      // Placeholder images for other alumni
+      return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
+    }
+  };
+
+  const alumImages = getAlumImages(id);
 
   const handleCardClick = () => {
     setIsModalOpen(true);
