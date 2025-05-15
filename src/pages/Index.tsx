@@ -1,7 +1,7 @@
 
 import React from 'react';
 import Navbar from '../components/Navbar';
-import CollegeGrid from '../components/CollegeGrid';
+import AlumniGrid from '../components/AlumniGrid';
 
 const Index: React.FC = () => {
   return (
@@ -14,13 +14,13 @@ const Index: React.FC = () => {
             Uncover the Aluminati.
           </h1>
           <p className="text-xl md:text-2xl mt-8 max-w-2xl text-gray-700 fade-in" style={{animationDelay: '0.2s'}}>
-            Choose your college. Discover the legends.
+            Discover the legends.
           </p>
         </div>
         
-        <div className="border-t border-gray-200 py-12">
-          <h2 className="text-xl font-serif mb-12">Select a college to explore</h2>
-          <CollegeGrid />
+        <div className="py-12">
+          <h2 className="text-xl font-serif mb-12">Explore noteworthy alumni</h2>
+          <AlumniGrid />
         </div>
       </div>
       

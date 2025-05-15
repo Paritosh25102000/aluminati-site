@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 
 interface CarouselViewerProps {
   pages: string[];
@@ -48,6 +48,12 @@ const CarouselViewer: React.FC<CarouselViewerProps> = ({ pages }) => {
     setTouchEnd(null);
   };
 
+  const handleClose = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    // This will trigger the parent component's click handler
+    // which will flip the card back
+  };
+
   return (
     <div className="h-full relative">
       <div 
@@ -66,9 +72,9 @@ const CarouselViewer: React.FC<CarouselViewerProps> = ({ pages }) => {
               className="h-full" 
               style={{ width: `${100 / pages.length}%` }}
             >
-              <div className="h-full w-full flex items-center justify-center p-8 bg-gray-50">
-                <div className="bg-white p-6 max-w-full shadow-sm">
-                  <div className="prose prose-lg max-w-none">
+              <div className="h-full w-full flex items-center justify-center p-6 bg-gray-50">
+                <div className="bg-white p-6 max-w-full shadow-sm overflow-auto max-h-full">
+                  <div className="prose prose-sm max-w-none">
                     <div dangerouslySetInnerHTML={{ __html: page }} />
                   </div>
                 </div>
@@ -83,26 +89,34 @@ const CarouselViewer: React.FC<CarouselViewerProps> = ({ pages }) => {
         <button 
           onClick={handlePrevious}
           disabled={currentPage === 0}
-          className="p-2 bg-white border border-gray-200 disabled:opacity-50"
+          className="p-2 bg-white border border-gray-200 disabled:opacity-50 rounded-full"
         >
           <ChevronLeft size={16} />
         </button>
         <button 
           onClick={handleNext}
           disabled={currentPage === pages.length - 1}
-          className="p-2 bg-white border border-gray-200 disabled:opacity-50"
+          className="p-2 bg-white border border-gray-200 disabled:opacity-50 rounded-full"
         >
           <ChevronRight size={16} />
         </button>
       </div>
       
       {/* Page indicator */}
-      <div className="absolute bottom-4 left-4 bg-white px-2 py-1 text-xs border border-gray-200">
+      <div className="absolute bottom-4 left-4 bg-white px-2 py-1 text-xs border border-gray-200 rounded-full">
         {currentPage + 1} / {pages.length}
       </div>
       
-      {/* Swipe indicator */}
-      {currentPage < pages.length - 1 && (
+      {/* Close button */}
+      <button 
+        onClick={handleClose}
+        className="absolute top-4 right-4 z-10 p-2 bg-white border border-gray-200 text-xs rounded-full shadow-sm hover:bg-gray-50"
+      >
+        <X size={16} />
+      </button>
+      
+      {/* Swipe indicator - only show on first page and if there are more pages */}
+      {currentPage === 0 && pages.length > 1 && (
         <div className="absolute top-1/2 right-4 transform -translate-y-1/2 bg-black bg-opacity-30 text-white p-2 rounded-full animate-pulse">
           <ChevronRight size={16} />
         </div>
