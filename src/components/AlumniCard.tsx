@@ -41,6 +41,12 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/961a3fbb-61f6-40f1-b4dc-6e377a279714.png',
         '/lovable-uploads/e1632172-fa6e-4ced-bad6-869fc5f09bb6.png'
       ];
+    } else if (id === 'iiml-1') {
+      return [
+        '/lovable-uploads/56a9a73a-5953-48e9-af98-431c305497cc.png',
+        '/lovable-uploads/36fa225d-a77c-4dd9-91c5-17efa01a558d.png',
+        '/lovable-uploads/64fd8b28-e2d0-419f-adb2-c59d4f8b6b94.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
