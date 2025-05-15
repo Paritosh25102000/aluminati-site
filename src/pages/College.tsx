@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -299,6 +300,8 @@ const College: React.FC = () => {
               name={alum.name}
               photo={alum.photo}
               college={collegeInfo.name}
+              collegeLogo={collegeInfo.logo}
+              collegeShortName={id?.toUpperCase() || ''}
               role={alum.role}
               pdfPages={alum.pdfPages}
             />
