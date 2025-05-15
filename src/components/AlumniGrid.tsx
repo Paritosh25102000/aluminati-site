@@ -23,7 +23,7 @@ const allAlumni: Alumnus[] = [
     college: 'Indian Institute of Management Bangalore',
     collegeId: 'iimb',
     collegeLogo: '/lovable-uploads/IIMB.png',
-    role: 'Product Manager',
+    role: 'Management Trainee @ HUL',
     pdfPages: [
       `<h2>Akansha Chachra</h2>
       <p>Class of 2020</p>
@@ -41,11 +41,11 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iimv-1',
     name: 'Tammanna Mankotia',
-    photo: '/lovable-uploads/0517c383-d482-449f-9cd2-8276be99dd49.png',
+    photo: '/lovable-uploads/ae1f2802-86cc-49c4-be59-15436154809e.png',
     college: 'Indian Institute of Management Visakhapatnam',
     collegeId: 'iimv',
     collegeLogo: '/lovable-uploads/IIMV.png',
-    role: 'Strategy Consultant',
+    role: 'Management Trainee @ Havells',
     pdfPages: [
       `<h2>Tammanna Mankotia</h2>
       <p>Class of 2019</p>
@@ -63,7 +63,7 @@ const allAlumni: Alumnus[] = [
     college: 'Indian Institute of Management Lucknow',
     collegeId: 'iiml',
     collegeLogo: '/lovable-uploads/IIML.jpeg',
-    role: 'Management Trainee',
+    role: 'Management Trainee @ HUL',
     pdfPages: [
       `<h2>Tanya Bahl</h2>
       <p>Class of 2022</p>

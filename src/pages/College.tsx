@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -41,7 +42,7 @@ const colleges: College[] = [
         id: 'iimb-1',
         name: 'Akansha Chachra',
         photo: '/lovable-uploads/4f42a3e3-c4b2-4284-b3fa-433c7b04bd5d.png',
-        role: 'Product Manager',
+        role: 'Management Trainee @ HUL',
         pdfPages: [
           // We'll replace these with actual images in the AlumniCard component
           '/lovable-uploads/969a824c-fb60-4498-9393-beb78f181d77.png',
@@ -64,8 +65,8 @@ const colleges: College[] = [
       {
         id: 'iimv-1',
         name: 'Tammanna Mankotia',
-        photo: '/lovable-uploads/0517c383-d482-449f-9cd2-8276be99dd49.png',
-        role: 'Strategy Consultant',
+        photo: '/lovable-uploads/ae1f2802-86cc-49c4-be59-15436154809e.png',
+        role: 'Management Trainee @ Havells',
         pdfPages: [
           `<h2>Tammanna Mankotia</h2>
           <p>Class of 2019</p>
@@ -92,7 +93,7 @@ const colleges: College[] = [
         id: 'iiml-1',
         name: 'Tanya Bahl',
         photo: '/lovable-uploads/cc0ecc8d-579c-4d8d-a79b-e5f958f80ad4.png',
-        role: 'Management Trainee',
+        role: 'Management Trainee @ HUL',
         pdfPages: [
           `<h2>Tanya Bahl</h2>
           <p>Class of 2022</p>
