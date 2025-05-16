@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -64,15 +63,15 @@ const colleges: College[] = [
     alumni: [
       {
         id: 'iimv-1',
-        name: 'Tammanna Mankotia',
+        name: 'Tamanna Mankotia',
         photo: '/lovable-uploads/ae1f2802-86cc-49c4-be59-15436154809e.png',
         role: 'Management Trainee @ Havells',
         pdfPages: [
-          `<h2>Tammanna Mankotia</h2>
+          `<h2>Tamanna Mankotia</h2>
           <p>Class of 2019</p>
-          <p>Tammanna graduated from IIM Visakhapatnam with a focus on Strategic Management. She was a key member of the Consulting Club during her MBA.</p>`,
+          <p>Tamanna graduated from IIM Visakhapatnam with a focus on Strategic Management. She was a key member of the Consulting Club during her MBA.</p>`,
           `<h2>Professional Experience</h2>
-          <p>Tammanna joined McKinsey & Company post-MBA and has worked on strategic initiatives for clients across FMCG, Telecom, and Healthcare sectors.</p>`,
+          <p>Tamanna joined McKinsey & Company post-MBA and has worked on strategic initiatives for clients across FMCG, Telecom, and Healthcare sectors.</p>`,
           `<h2>Notable Projects</h2>
           <p>Led a digital transformation project for a leading telecom provider that resulted in 35% improvement in customer retention and 20% increase in digital adoption.</p>`
         ]
@@ -102,6 +101,33 @@ const colleges: College[] = [
           <p>After graduation, Tanya joined Hindustan Unilever as a Management Trainee. She has been working on strategic brand initiatives across multiple product categories.</p>`,
           `<h2>Notable Projects</h2>
           <p>Tanya led a successful market penetration strategy for rural India, increasing product adoption by 27% in targeted regions within six months.</p>`
+        ]
+      }
+    ]
+  },
+  {
+    id: 'iima',
+    name: 'Indian Institute of Management Ahmedabad',
+    logo: '/lovable-uploads/33a1d3a5-bb6e-41be-9072-475d1eb4b01d.png',
+    shortName: 'IIMA',
+    description: 'IIM Ahmedabad is a public business school located in Ahmedabad, Gujarat, India. It was the second IIM to be established, after IIM Calcutta.',
+    established: '1961',
+    location: 'Ahmedabad, Gujarat',
+    website: 'https://www.iima.ac.in/',
+    alumni: [
+      {
+        id: 'iima-1',
+        name: 'Kislaya',
+        photo: '/lovable-uploads/cff2b7b9-8029-4cb6-9e06-d2abe12e4fa8.png',
+        role: 'Management Trainee @ TAS',
+        pdfPages: [
+          `<h2>Kislaya</h2>
+          <p>Class of 2023</p>
+          <p>Kislaya graduated from IIM Ahmedabad with a focus on Strategy and Leadership. During his time at IIMA, he was actively involved in various campus initiatives.</p>`,
+          `<h2>Professional Journey</h2>
+          <p>After graduation, Kislaya joined Tata Administrative Services (TAS) as a Management Trainee, working on strategic initiatives across the Tata Group.</p>`,
+          `<h2>Notable Achievements</h2>
+          <p>Kislaya has shown exceptional leadership skills and strategic thinking in his role, contributing to key business transformation projects.</p>`
         ]
       }
     ]
@@ -156,33 +182,6 @@ const colleges: College[] = [
           <p>After graduation, Kedar joined Google as a Software Engineer. He has contributed to key projects including the development of Google Cloud infrastructure components.</p>`,
           `<h2>Technical Innovations</h2>
           <p>Kedar developed an open-source library for distributed computing that has been adopted by several major tech companies and has over 5,000 stars on GitHub.</p>`
-        ]
-      }
-    ]
-  },
-  {
-    id: 'iima',
-    name: 'Indian Institute of Management Ahmedabad',
-    logo: '/lovable-uploads/IIMA.png',
-    shortName: 'IIMA',
-    description: 'IIM Ahmedabad is a public business school located in Ahmedabad, Gujarat, India. It was the second IIM to be established, after IIM Calcutta.',
-    established: '1961',
-    location: 'Ahmedabad, Gujarat',
-    website: 'https://www.iima.ac.in/',
-    alumni: [
-      {
-        id: 'iima-1',
-        name: 'Vikram Mehta',
-        photo: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-        role: 'Investment Banker',
-        pdfPages: [
-          `<h2>Vikram Mehta</h2>
-          <p>Class of 2015</p>
-          <p>Vikram graduated from IIM Ahmedabad with specialization in Finance. He was a gold medalist of his batch.</p>`,
-          `<h2>Career Path</h2>
-          <p>After IIMA, Vikram joined Goldman Sachs and has risen to become a Vice President in the Investment Banking Division.</p>`,
-          `<h2>Notable Deals</h2>
-          <p>Vikram has worked on several high-profile merger and acquisition deals in the technology sector with a combined value of over $5 billion.</p>`
         ]
       }
     ]

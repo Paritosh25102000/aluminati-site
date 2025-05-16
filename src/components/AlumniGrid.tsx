@@ -1,3 +1,4 @@
+
 import React from 'react';
 import AlumniCard from './AlumniCard';
 
@@ -71,6 +72,24 @@ const allAlumni: Alumnus[] = [
       <p>After graduation, Tanya joined Hindustan Unilever as a Management Trainee. She has been working on strategic brand initiatives across multiple product categories.</p>`,
       `<h2>Notable Projects</h2>
       <p>Tanya led a successful market penetration strategy for rural India, increasing product adoption by 27% in targeted regions within six months.</p>`
+    ]
+  },
+  {
+    id: 'iima-1',
+    name: 'Kislaya',
+    photo: '/lovable-uploads/cff2b7b9-8029-4cb6-9e06-d2abe12e4fa8.png',
+    college: 'Indian Institute of Management Ahmedabad',
+    collegeId: 'iima',
+    collegeLogo: '/lovable-uploads/33a1d3a5-bb6e-41be-9072-475d1eb4b01d.png',
+    role: 'Management Trainee @ TAS',
+    pdfPages: [
+      `<h2>Kislaya</h2>
+      <p>Class of 2023</p>
+      <p>Kislaya graduated from IIM Ahmedabad with a focus on Strategy and Leadership. During his time at IIMA, he was actively involved in various campus initiatives.</p>`,
+      `<h2>Professional Journey</h2>
+      <p>After graduation, Kislaya joined Tata Administrative Services (TAS) as a Management Trainee, working on strategic initiatives across the Tata Group.</p>`,
+      `<h2>Notable Achievements</h2>
+      <p>Kislaya has shown exceptional leadership skills and strategic thinking in his role, contributing to key business transformation projects.</p>`
     ]
   }
 ];

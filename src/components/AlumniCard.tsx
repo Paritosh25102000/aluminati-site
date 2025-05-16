@@ -47,6 +47,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/36fa225d-a77c-4dd9-91c5-17efa01a558d.png',
         '/lovable-uploads/64fd8b28-e2d0-419f-adb2-c59d4f8b6b94.png'
       ];
+    } else if (id === 'iima-1') {
+      // For Kislaya, we'll use placeholder images
+      return [
+        '/lovable-uploads/cff2b7b9-8029-4cb6-9e06-d2abe12e4fa8.png',
+        'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80',
+        'https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
