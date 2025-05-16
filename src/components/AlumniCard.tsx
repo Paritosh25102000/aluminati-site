@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { AspectRatio } from './ui/aspect-ratio';
 import AlumImageModal from './AlumImageModal';
 import { Card, CardContent } from './ui/card';
+import { Avatar, AvatarImage, AvatarFallback } from './ui/avatar';
 
 interface AlumniCardProps {
   id: string;
@@ -60,42 +61,49 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
     }
   };
 
-  const alumImages = getAlumImages(id);
+  // Memoize the alumni images for better performance
+  const alumImages = React.useMemo(() => getAlumImages(id), [id]);
 
-  const handleCardClick = () => {
+  const handleCardClick = React.useCallback(() => {
     setIsModalOpen(true);
-  };
+  }, []);
 
   return (
     <>
       <Card 
-        className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-300 cursor-pointer group h-full"
+        className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer group h-full"
         onClick={handleCardClick}
       >
         <AspectRatio ratio={3/4} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
-            {/* College logo badge */}
-            <div className="absolute top-4 right-4 z-10 w-12 h-12 bg-white rounded-full p-1 shadow-sm flex items-center justify-center">
-              <img 
-                src={collegeLogo} 
-                alt={`${college} Logo`} 
-                className="max-w-full max-h-full object-contain"
-              />
+            {/* College logo badge - Now using Avatar component for perfect circles */}
+            <div className="absolute top-4 right-4 z-10">
+              <Avatar className="w-12 h-12 border-2 border-white shadow-sm">
+                <AvatarImage 
+                  src={collegeLogo} 
+                  alt={`${college} Logo`} 
+                  className="p-1"
+                />
+                <AvatarFallback className="bg-white text-xs">
+                  {collegeShortName.substring(0, 2)}
+                </AvatarFallback>
+              </Avatar>
             </div>
             
-            {/* Photo */}
+            {/* Photo with optimized rendering */}
             <div className="h-[60%] overflow-hidden">
               <img 
                 src={photo} 
                 alt={name} 
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+                className="w-full h-full object-cover transform transition-transform duration-300 will-change-transform group-hover:scale-105"
               />
             </div>
             
-            {/* Info */}
+            {/* Info section */}
             <div className="h-[40%] p-4 flex flex-col justify-between flex-grow">
               <div>
-                <h3 className="text-lg font-serif line-clamp-1">{name}</h3>
+                <h3 className="text-lg font-serif font-medium line-clamp-1">{name}</h3>
                 <p className="text-sm text-gray-500 mt-1">{collegeShortName}</p>
               </div>
               <p className="text-sm font-medium line-clamp-2 mt-1">{role}</p>
@@ -114,4 +122,4 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
   );
 };
 
-export default AlumniCard;
+export default React.memo(AlumniCard);
