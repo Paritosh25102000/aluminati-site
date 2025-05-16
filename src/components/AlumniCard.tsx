@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { AspectRatio } from './ui/aspect-ratio';
 import AlumImageModal from './AlumImageModal';
@@ -68,15 +67,37 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
     setIsModalOpen(true);
   }, []);
 
+  // Generate a subtle unique gradient for each card based on the ID
+  const getCardGradient = React.useMemo(() => {
+    // Create a deterministic but seemingly random gradient based on ID
+    const hash = id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
+    
+    // Use the hash to determine gradient colors - keeping them subtle and on-brand
+    const hue1 = (hash * 20) % 360;
+    const hue2 = (hue1 + 30) % 360;
+    
+    return {
+      overlay: `linear-gradient(135deg, hsla(${hue1}, 70%, 95%, 0.4), hsla(${hue2}, 70%, 95%, 0.2))`,
+      infoSection: `linear-gradient(180deg, hsla(${hue1}, 70%, 98%, 1), hsla(${hue2}, 70%, 98%, 1))`
+    };
+  }, [id]);
+
   return (
     <>
       <Card 
         className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer group h-full"
         onClick={handleCardClick}
+        style={{ transform: 'translateZ(0)' }} // Hardware acceleration for smoother animations
       >
         <AspectRatio ratio={3/4} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
-            {/* College logo badge - Now using Avatar component for perfect circles */}
+            {/* Subtle gradient overlay for the entire card */}
+            <div 
+              className="absolute inset-0 z-0 opacity-60 transition-opacity duration-300 group-hover:opacity-80"
+              style={{ background: getCardGradient.overlay }}
+            />
+            
+            {/* College logo badge - Using Avatar component for perfect circles */}
             <div className="absolute top-4 right-4 z-10">
               <Avatar className="w-12 h-12 border-2 border-white shadow-sm">
                 <AvatarImage 
@@ -100,8 +121,11 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               />
             </div>
             
-            {/* Info section */}
-            <div className="h-[40%] p-4 flex flex-col justify-between flex-grow">
+            {/* Info section with gradient */}
+            <div 
+              className="h-[40%] p-4 flex flex-col justify-between flex-grow relative z-1"
+              style={{ background: getCardGradient.infoSection }}
+            >
               <div>
                 <h3 className="text-lg font-serif font-medium line-clamp-1">{name}</h3>
                 <p className="text-sm text-gray-500 mt-1">{collegeShortName}</p>
@@ -122,4 +146,5 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
   );
 };
 
+// Using React.memo to prevent unnecessary re-renders
 export default React.memo(AlumniCard);
