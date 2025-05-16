@@ -62,11 +62,11 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
   return (
     <>
       <Card 
-        className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-300 cursor-pointer group"
+        className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-300 cursor-pointer group h-full"
         onClick={handleCardClick}
       >
-        <AspectRatio ratio={3/4} className="bg-white">
-          <div className="relative h-full">
+        <AspectRatio ratio={3/4} className="bg-white h-full">
+          <div className="relative h-full flex flex-col">
             {/* College logo badge */}
             <div className="absolute top-4 right-4 z-10 w-12 h-12 bg-white rounded-full p-1 shadow-sm flex items-center justify-center">
               <img 
@@ -77,7 +77,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
             </div>
             
             {/* Photo */}
-            <div className="h-[65%] overflow-hidden">
+            <div className="h-[60%] overflow-hidden">
               <img 
                 src={photo} 
                 alt={name} 
@@ -86,12 +86,12 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
             </div>
             
             {/* Info */}
-            <div className="h-[35%] p-4 flex flex-col justify-between">
+            <div className="h-[40%] p-4 flex flex-col justify-between flex-grow">
               <div>
-                <h3 className="text-xl font-serif">{name}</h3>
+                <h3 className="text-lg font-serif line-clamp-1">{name}</h3>
                 <p className="text-sm text-gray-500 mt-1">{collegeShortName}</p>
               </div>
-              <p className="text-sm font-medium">{role}</p>
+              <p className="text-sm font-medium line-clamp-2 mt-1">{role}</p>
             </div>
           </div>
         </AspectRatio>
