@@ -1,11 +1,26 @@
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import Navbar from '../components/Navbar';
 import AlumniGrid from '../components/AlumniGrid';
 
 const Index: React.FC = () => {
+  useEffect(() => {
+    const handleScroll = () => {
+      const scrollTop = window.scrollY;
+      const height = document.body.scrollHeight - window.innerHeight;
+      const scrollPercentage = Math.min((scrollTop / height) * 100, 100);
+      
+      document.documentElement.style.setProperty('--scroll-percentage', `${scrollPercentage}%`);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    handleScroll(); // Initialize on load
+    
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col dynamic-gradient-bg">
       <Navbar />
       
       <div className="container-custom flex-grow">
