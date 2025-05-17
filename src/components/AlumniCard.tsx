@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { AspectRatio } from './ui/aspect-ratio';
 import AlumImageModal from './AlumImageModal';
@@ -104,7 +105,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
             <div className="h-[40%] p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
               <div>
                 <h3 className="text-lg font-serif font-medium line-clamp-1">{name}</h3>
-                <p className="text-sm text-gray-500 mt-1">{collegeShortName}</p>
+                <p className="text-sm text-gray-500 mt-1 line-clamp-2">{college}</p>
               </div>
               <p className="text-sm font-medium line-clamp-2 mt-1">{role}</p>
             </div>
