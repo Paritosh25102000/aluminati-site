@@ -66,6 +66,18 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/2b9662f4-0560-4785-aeca-47712502cfbc.png',
         '/lovable-uploads/01724f12-054e-4db5-854b-be3bfd6eb885.png'
       ];
+    } else if (id === 'iimk-1') {
+      return [
+        '/lovable-uploads/ce324cd5-6f1b-48b5-a810-af990c4cebdb.png',
+        '/lovable-uploads/6b3934f1-8259-45ea-8625-acf157655a23.png',
+        '/lovable-uploads/50a00813-1ed5-43a7-8d09-997f1b31dbf4.png'
+      ];
+    } else if (id === 'nmims-1') {
+      return [
+        '/lovable-uploads/17281b13-8b01-4b19-b8a4-e7a647205fb9.png',
+        '/lovable-uploads/e117374f-50eb-47cb-89bd-6d722aa7f84c.png',
+        '/lovable-uploads/c993a1f9-3284-44f3-b0c2-93f9c5c0969b.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
@@ -84,17 +96,16 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
       <Card 
         className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer group h-full bg-white"
         onClick={handleCardClick}
-        style={{ transform: 'translateZ(0)' }} // Hardware acceleration for smoother animations
+        style={{ transform: 'translateZ(0)' }}
       >
         <AspectRatio ratio={3/4} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
-            {/* College logo badge - Fixed to perfectly fill the circle */}
             <div className="absolute top-4 right-4 z-10">
               <Avatar className="w-12 h-12 border-2 border-white shadow-sm">
                 <AvatarImage 
                   src={collegeLogo} 
                   alt={`${college} Logo`} 
-                  className="object-cover w-full h-full" // Changed to object-cover and removed padding
+                  className="object-cover w-full h-full"
                 />
                 <AvatarFallback className="bg-white text-xs">
                   {collegeShortName.substring(0, 2)}
@@ -102,7 +113,6 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               </Avatar>
             </div>
             
-            {/* Photo with optimized rendering */}
             <div className="h-[60%] overflow-hidden">
               <img 
                 src={photo} 
@@ -112,7 +122,6 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               />
             </div>
             
-            {/* Info section - plain white background */}
             <div className="h-[40%] p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
               <div>
                 <h3 className="text-lg font-serif font-medium line-clamp-1">{name}</h3>
@@ -134,5 +143,4 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
   );
 };
 
-// Using React.memo to prevent unnecessary re-renders
 export default React.memo(AlumniCard);
