@@ -1,3 +1,4 @@
+
 import React from 'react';
 import AlumniCard from './AlumniCard';
 
@@ -92,23 +93,22 @@ const allAlumni: Alumnus[] = [
       <p>Kislaya has shown exceptional leadership skills and strategic thinking in his role, contributing to key business transformation projects.</p>`
     ]
   },
-  // New alumni additions
+  // New alumni additions with updated photos and content
   {
     id: 'mit-wpu-1',
     name: 'Nandini Joshi',
-    photo: 'https://images.unsplash.com/photo-1494790108755-2616b332c3c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/c993a1f9-3284-44f3-b0c2-93f9c5c0969b.png',
     college: 'MIT World Peace University',
     collegeId: 'mit-wpu',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/e117374f-50eb-47cb-89bd-6d722aa7f84c.png',
     role: 'Consultant Finance Transformation @ Deloitte',
     pdfPages: [
-      `<h2>Nandini Joshi</h2>
-      <p>MBA Graduate</p>
-      <p>Nandini completed her MBA from MIT World Peace University with a specialization in Finance. She was actively involved in finance club activities and case study competitions.</p>`,
-      `<h2>Professional Experience</h2>
-      <p>Currently working as a Consultant in Finance Transformation at Deloitte, where she helps organizations optimize their financial processes and implement digital solutions.</p>`,
-      `<h2>Key Expertise</h2>
-      <p>Specializes in financial process optimization, ERP implementations, and digital transformation initiatives in the finance domain.</p>`
+      `<h2>One Thing You'd Tell a Nervous Incoming Student @ MIT WPU</h2>
+      <p>Feeling nervous means you're stepping into something meaningful. I was the same: unsure, overwhelmed, and constantly questioning if I was doing enough. But I learned that success isn't about having it all figured out; it's about being open, curious, and ready to grow. Say yes to opportunities, even if you're unsure. Start small, but show up. Speak up. The person you become here will surprise you in the best ways. Success isn't luck: it's mindset, effort, and belief. Manifest. Prepare. Conquer.</p>`,
+      `<h2>One Unconventional Decision You Made During Your MBA That Paid Off</h2>
+      <p>Choosing to work on a government-patented hackathon project while pursuing a dual specialization in Business Analytics and Finance was an unconventional move. While most focused solely on academics and placements, I applied my learning in a high-impact, real-world setting. Winning that hackathon didn't just boost my confidence, it laid the groundwork for my future in finance transformation. It showed me how ideas become outcomes, and how stepping off the beaten path often brings the greatest growth.</p>`,
+      `<h2>What's One Misconception People Have About MIT WPU, and What's the Reality?</h2>
+      <p>Many think MIT-WPU is just about structured academics and placements. In reality, it offers far more if you take the initiative. I was encouraged to enter national competitions, lead cross-functional projects, and apply learning to real challenges. The faculty was supportive, and the environment pushed me to grow beyond the classroom. MIT became a launchpad for both personal and professional development. The opportunities are there, you just have to chase them!</p>`
     ]
   },
   {
@@ -117,25 +117,25 @@ const allAlumni: Alumnus[] = [
     photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     college: 'Indian Institute of Technology Madras',
     collegeId: 'iit-madras',
-    collegeLogo: '/lovable-uploads/IIT.png',
+    collegeLogo: '/lovable-uploads/6b3934f1-8259-45ea-8625-acf157655a23.png',
     role: 'Data Science Consultant @ Deloitte',
     pdfPages: [
-      `<h2>Siddhi Pitale</h2>
-      <p>MSc Mathematics Graduate</p>
-      <p>Siddhi completed her MSc in Mathematics from IIT Madras, focusing on statistical modeling and computational mathematics.</p>`,
-      `<h2>Career Path</h2>
-      <p>Currently working as a Data Science Consultant at Deloitte, applying advanced mathematical concepts to solve complex business problems through data analytics.</p>`,
-      `<h2>Technical Skills</h2>
-      <p>Expert in machine learning algorithms, statistical analysis, and data visualization. Has worked on predictive modeling projects across various industries.</p>`
+      `<h2>One Thing You'd Tell a Nervous Incoming Student @ IIT-M</h2>
+      <p>While starting out, you might feel overwhelmed and pick a niche without knowing what else is out there. But I think 'breadth, not depth' is crucial when you're starting out in IITM. Explore as much as you possibly can—the resources are endless, there is a sea of brilliant minds within arm's reach. And don't forget to take a minute every once in a while to appreciate it all, I know I miss that place more than anything.</p>`,
+      `<h2>One Thing You Wish You Knew Before Joining IIT-M</h2>
+      <p>Have a serious hobby. It might seem silly, but at a place like IIT-M where the academic pressure is high, you need something to keep you going. Pick up that guitar, start running again, it could be anything. I'm sure you'll find a club for it too. It helps to know people outside of your academic circle, you might end up collaborating on something later—who knows.</p>`,
+      `<h2>Favourite Memory During Your Time There & Any Go-To Spots That You Miss?</h2>
+      <p>My favourite spot was definitely the Open Air Theatre. The concerts were brilliant, but I still remember one night when my friends and I went to watch 'Bullet Train' on a whim (for 30 rupees a ticket, by the way) and it started raining. We sat there with our leaky umbrellas and watched the whole movie. I can still feel the raindrops on the edge of my sleeve. I don't think I'll ever forget that night.</p>
+      <p>Cycling around the campus late at night with friends was one of my favourite things to do too.</p>`
     ]
   },
   {
     id: 'iimk-1',
     name: 'Anshu Chowdhary',
-    photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/0a9f0c46-f7f1-43a3-8423-88208faaf76a.png',
     college: 'Indian Institute of Management Kozhikode',
     collegeId: 'iimk',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/ce324cd5-6f1b-48b5-a810-af990c4cebdb.png',
     role: 'Product Manager @ HDFC',
     pdfPages: [
       `<h2>Anshu Chowdhary</h2>
@@ -150,10 +150,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'nmims-1',
     name: 'Aditi Banerjee',
-    photo: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/17281b13-8b01-4b19-b8a4-e7a647205fb9.png',
     college: 'Narsee Monjee Institute of Management Studies',
     collegeId: 'nmims',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/50a00813-1ed5-43a7-8d09-997f1b31dbf4.png',
     role: 'Associate Consultant @ Auronova Consulting',
     pdfPages: [
       `<h2>Aditi Banerjee</h2>

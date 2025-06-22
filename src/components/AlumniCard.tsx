@@ -49,11 +49,22 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/64fd8b28-e2d0-419f-adb2-c59d4f8b6b94.png'
       ];
     } else if (id === 'iima-1') {
-      // Using the uploaded images for Kislaya
       return [
         '/lovable-uploads/9ba1664c-713a-4bec-9500-dedacdfd4cf3.png',
         '/lovable-uploads/e712e107-b0e9-4d2a-bdd3-eca8cb566f99.png',
         '/lovable-uploads/063e6ea6-53fe-46e0-91cb-4b758a770174.png'
+      ];
+    } else if (id === 'mit-wpu-1') {
+      return [
+        '/lovable-uploads/00eaba2b-9e58-4b1e-96a7-3cc64f8d07e0.png',
+        '/lovable-uploads/f65c1c20-57aa-4ab5-8a22-b75693421a21.png',
+        '/lovable-uploads/de1a6c37-47fd-4471-aee7-885c65336161.png'
+      ];
+    } else if (id === 'iit-madras-1') {
+      return [
+        '/lovable-uploads/0f971500-1162-4139-8b94-4fcd5dd51c9a.png',
+        '/lovable-uploads/2b9662f4-0560-4785-aeca-47712502cfbc.png',
+        '/lovable-uploads/01724f12-054e-4db5-854b-be3bfd6eb885.png'
       ];
     } else {
       // Placeholder images for other alumni
@@ -77,13 +88,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
       >
         <AspectRatio ratio={3/4} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
-            {/* College logo badge - Using Avatar component for perfect circles */}
+            {/* College logo badge - Fixed to perfectly fill the circle */}
             <div className="absolute top-4 right-4 z-10">
               <Avatar className="w-12 h-12 border-2 border-white shadow-sm">
                 <AvatarImage 
                   src={collegeLogo} 
                   alt={`${college} Logo`} 
-                  className="object-contain p-1.5" // Added object-contain and increased padding
+                  className="object-cover w-full h-full" // Changed to object-cover and removed padding
                 />
                 <AvatarFallback className="bg-white text-xs">
                   {collegeShortName.substring(0, 2)}
