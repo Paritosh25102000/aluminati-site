@@ -150,10 +150,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'nmims-1',
     name: 'Aditi Banerjee',
-    photo: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/e7b47fd5-761b-4199-aa35-06b7a9fef046.png',
     college: 'Narsee Monjee Institute of Management Studies',
     collegeId: 'nmims',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/1308281c-1856-4a18-8eef-a232f3f8d1de.png',
     role: 'Associate Consultant @ Auronova Consulting',
     pdfPages: [
       `<h2>Aditi Banerjee</h2>

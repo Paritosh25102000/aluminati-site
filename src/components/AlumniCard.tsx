@@ -76,6 +76,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/4f68e6e0-fc29-493a-b51c-c2bf05f0f6fb.png',
         '/lovable-uploads/c25363d4-66ae-49d9-8113-fbc239a0e9a6.png'
       ];
+    } else if (id === 'nmims-1') {
+      // Using the uploaded images for Aditi Banerjee
+      return [
+        '/lovable-uploads/01c095e9-878c-4112-87f5-662380d92df5.png',
+        '/lovable-uploads/b659fd39-184c-418d-a04c-f8d4a23d9b63.png',
+        '/lovable-uploads/7bb53ca6-9411-4e81-afc6-4eb808d8cf8d.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
