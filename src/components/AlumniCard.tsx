@@ -49,34 +49,11 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/64fd8b28-e2d0-419f-adb2-c59d4f8b6b94.png'
       ];
     } else if (id === 'iima-1') {
+      // Using the uploaded images for Kislaya
       return [
         '/lovable-uploads/9ba1664c-713a-4bec-9500-dedacdfd4cf3.png',
         '/lovable-uploads/e712e107-b0e9-4d2a-bdd3-eca8cb566f99.png',
         '/lovable-uploads/063e6ea6-53fe-46e0-91cb-4b758a770174.png'
-      ];
-    } else if (id === 'mit-wpu-1') {
-      return [
-        '/lovable-uploads/00eaba2b-9e58-4b1e-96a7-3cc64f8d07e0.png',
-        '/lovable-uploads/f65c1c20-57aa-4ab5-8a22-b75693421a21.png',
-        '/lovable-uploads/de1a6c37-47fd-4471-aee7-885c65336161.png'
-      ];
-    } else if (id === 'iit-madras-1') {
-      return [
-        '/lovable-uploads/0f971500-1162-4139-8b94-4fcd5dd51c9a.png',
-        '/lovable-uploads/2b9662f4-0560-4785-aeca-47712502cfbc.png',
-        '/lovable-uploads/01724f12-054e-4db5-854b-be3bfd6eb885.png'
-      ];
-    } else if (id === 'iimk-1') {
-      return [
-        '/lovable-uploads/ce324cd5-6f1b-48b5-a810-af990c4cebdb.png',
-        '/lovable-uploads/6b3934f1-8259-45ea-8625-acf157655a23.png',
-        '/lovable-uploads/50a00813-1ed5-43a7-8d09-997f1b31dbf4.png'
-      ];
-    } else if (id === 'nmims-1') {
-      return [
-        '/lovable-uploads/17281b13-8b01-4b19-b8a4-e7a647205fb9.png',
-        '/lovable-uploads/e117374f-50eb-47cb-89bd-6d722aa7f84c.png',
-        '/lovable-uploads/c993a1f9-3284-44f3-b0c2-93f9c5c0969b.png'
       ];
     } else {
       // Placeholder images for other alumni
@@ -96,16 +73,17 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
       <Card 
         className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer group h-full bg-white"
         onClick={handleCardClick}
-        style={{ transform: 'translateZ(0)' }}
+        style={{ transform: 'translateZ(0)' }} // Hardware acceleration for smoother animations
       >
         <AspectRatio ratio={3/4} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
+            {/* College logo badge - Using Avatar component for perfect circles */}
             <div className="absolute top-4 right-4 z-10">
               <Avatar className="w-12 h-12 border-2 border-white shadow-sm">
                 <AvatarImage 
                   src={collegeLogo} 
                   alt={`${college} Logo`} 
-                  className="object-cover w-full h-full"
+                  className="object-contain p-1.5" // Added object-contain and increased padding
                 />
                 <AvatarFallback className="bg-white text-xs">
                   {collegeShortName.substring(0, 2)}
@@ -113,6 +91,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               </Avatar>
             </div>
             
+            {/* Photo with optimized rendering */}
             <div className="h-[60%] overflow-hidden">
               <img 
                 src={photo} 
@@ -122,6 +101,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               />
             </div>
             
+            {/* Info section - plain white background */}
             <div className="h-[40%] p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
               <div>
                 <h3 className="text-lg font-serif font-medium line-clamp-1">{name}</h3>
@@ -143,4 +123,5 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
   );
 };
 
+// Using React.memo to prevent unnecessary re-renders
 export default React.memo(AlumniCard);
