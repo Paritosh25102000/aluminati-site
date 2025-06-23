@@ -114,10 +114,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iit-madras-1',
     name: 'Siddhi Pitale',
-    photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/c61373c0-43e4-4ca8-b69c-aad542c4e42d.png',
     college: 'Indian Institute of Technology Madras',
     collegeId: 'iit-madras',
-    collegeLogo: '/lovable-uploads/IIT.png',
+    collegeLogo: '/lovable-uploads/321ff51e-40af-47d5-aada-528a14860549.png',
     role: 'Data Science Consultant @ Deloitte',
     pdfPages: [
       `<h2>Siddhi Pitale</h2>

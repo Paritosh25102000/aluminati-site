@@ -62,6 +62,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/a0408e61-bc12-41ec-8519-25688a1a771b.png',
         '/lovable-uploads/403a7e5b-e28f-4428-9f61-4f50fbdee1f2.png'
       ];
+    } else if (id === 'iit-madras-1') {
+      // Using the uploaded images for Siddhi Pitale
+      return [
+        '/lovable-uploads/6237e7bc-bc3a-4d19-963f-c64908a1ae87.png',
+        '/lovable-uploads/be34f8a5-2092-4990-ae0a-a895daa7b940.png',
+        '/lovable-uploads/9f93eded-a3a2-45ec-9498-eaae3be52697.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
