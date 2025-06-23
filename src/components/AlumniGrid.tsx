@@ -132,10 +132,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iimk-1',
     name: 'Anshu Chowdhary',
-    photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/dd3a901a-e978-45ce-b774-2164b5c7cd42.png',
     college: 'Indian Institute of Management Kozhikode',
     collegeId: 'iimk',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/7ed903e3-15e4-4868-992f-6ca437694aeb.png',
     role: 'Product Manager @ HDFC',
     pdfPages: [
       `<h2>Anshu Chowdhary</h2>

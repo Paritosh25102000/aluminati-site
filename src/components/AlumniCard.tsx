@@ -69,6 +69,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/be34f8a5-2092-4990-ae0a-a895daa7b940.png',
         '/lovable-uploads/9f93eded-a3a2-45ec-9498-eaae3be52697.png'
       ];
+    } else if (id === 'iimk-1') {
+      // Using the uploaded images for Anshu Chowdhary
+      return [
+        '/lovable-uploads/2afb9fac-8e92-4087-9757-c0502929e9b9.png',
+        '/lovable-uploads/4f68e6e0-fc29-493a-b51c-c2bf05f0f6fb.png',
+        '/lovable-uploads/c25363d4-66ae-49d9-8113-fbc239a0e9a6.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
