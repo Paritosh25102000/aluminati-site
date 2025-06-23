@@ -1,4 +1,3 @@
-
 export interface Alumnus {
   id: string;
   name: string;
@@ -90,7 +89,7 @@ export const allAlumni: Alumnus[] = [
   {
     id: 'mit-wpu-1',
     name: 'Nandini Joshi',
-    photo: '/lovable-uploads/c993a1f9-3284-44f3-b0c2-93f9c5c0969b.png',
+    photo: '/lovable-uploads/00eaba2b-9e58-4b1e-96a7-3cc64f8d07e0.png',
     college: 'MIT World Peace University',
     collegeId: 'mit-wpu',
     collegeLogo: '/lovable-uploads/e117374f-50eb-47cb-89bd-6d722aa7f84c.png',
@@ -107,7 +106,7 @@ export const allAlumni: Alumnus[] = [
   {
     id: 'iit-madras-1',
     name: 'Siddhi Pitale',
-    photo: '/lovable-uploads/0f971500-1162-4139-8b94-4fcd5dd51c9a.png',
+    photo: '/lovable-uploads/2b9662f4-0560-4785-aeca-47712502cfbc.png',
     college: 'Indian Institute of Technology Madras',
     collegeId: 'iit-madras',
     collegeLogo: '/lovable-uploads/6b3934f1-8259-45ea-8625-acf157655a23.png',
@@ -125,7 +124,7 @@ export const allAlumni: Alumnus[] = [
   {
     id: 'iimk-1',
     name: 'Anshu Chowdhary',
-    photo: '/lovable-uploads/0a9f0c46-f7f1-43a3-8423-88208faaf76a.png',
+    photo: '/lovable-uploads/6b3934f1-8259-45ea-8625-acf157655a23.png',
     college: 'Indian Institute of Management Kozhikode',
     collegeId: 'iimk',
     collegeLogo: '/lovable-uploads/ce324cd5-6f1b-48b5-a810-af990c4cebdb.png',
@@ -143,7 +142,7 @@ export const allAlumni: Alumnus[] = [
   {
     id: 'nmims-1',
     name: 'Aditi Banerjee',
-    photo: '/lovable-uploads/17281b13-8b01-4b19-b8a4-e7a647205fb9.png',
+    photo: '/lovable-uploads/e117374f-50eb-47cb-89bd-6d722aa7f84c.png',
     college: 'Narsee Monjee Institute of Management Studies',
     collegeId: 'nmims',
     collegeLogo: '/lovable-uploads/50a00813-1ed5-43a7-8d09-997f1b31dbf4.png',
