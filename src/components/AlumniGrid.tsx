@@ -96,10 +96,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'mit-wpu-1',
     name: 'Nandini Joshi',
-    photo: 'https://images.unsplash.com/photo-1494790108755-2616b332c3c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/22ae1ef7-28a9-43ca-9a02-66f56124d5c0.png',
     college: 'MIT World Peace University',
     collegeId: 'mit-wpu',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/31c1b677-22fe-42ef-9470-3ef1c2499ded.png',
     role: 'Consultant Finance Transformation @ Deloitte',
     pdfPages: [
       `<h2>Nandini Joshi</h2>

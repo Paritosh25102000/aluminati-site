@@ -55,6 +55,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/e712e107-b0e9-4d2a-bdd3-eca8cb566f99.png',
         '/lovable-uploads/063e6ea6-53fe-46e0-91cb-4b758a770174.png'
       ];
+    } else if (id === 'mit-wpu-1') {
+      // Using the uploaded images for Nandini Joshi
+      return [
+        '/lovable-uploads/dc48b086-dc07-41f8-87b3-e4d877724ecb.png',
+        '/lovable-uploads/a0408e61-bc12-41ec-8519-25688a1a771b.png',
+        '/lovable-uploads/403a7e5b-e28f-4428-9f61-4f50fbdee1f2.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
@@ -83,7 +90,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
                 <AvatarImage 
                   src={collegeLogo} 
                   alt={`${college} Logo`} 
-                  className="object-contain p-1.5" // Added object-contain and increased padding
+                  className="object-cover" // Changed from object-contain to object-cover to fill the circle
                 />
                 <AvatarFallback className="bg-white text-xs">
                   {collegeShortName.substring(0, 2)}
