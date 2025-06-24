@@ -168,10 +168,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'ramjas-1',
     name: 'Vansh Kumar Sharma',
-    photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/5c7ad43e-1cb6-41aa-b4a6-18dd205c92fc.png',
     college: 'Ramjas College, University of Delhi',
     collegeId: 'ramjas',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/6dd607bb-d181-485d-9834-29a6698b6d3c.png',
     role: 'Analyst @ AON',
     pdfPages: [
       `<h2>Vansh Kumar Sharma</h2>
@@ -186,10 +186,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'spjimr-1',
     name: 'Prince Bothara',
-    photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/9964c1ae-be68-4996-bc64-0320b1b858be.png',
     college: 'S.P. Jain Institute of Management and Research',
     collegeId: 'spjimr',
-    collegeLogo: '/lovable-uploads/SPJIMR.jpg',
+    collegeLogo: '/lovable-uploads/dff80787-4200-4441-ace0-dd5731cd0a23.png',
     role: 'Management Trainee @ Godrej Properties',
     pdfPages: [
       `<h2>Prince Bothara</h2>
