@@ -91,11 +91,11 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/026b4b9a-5dd8-49df-9cde-9b684a992741.png'
       ];
     } else if (id === 'spjimr-1') {
-      // Carousel images for Prince Bothara - need to add the actual uploaded images
+      // Correct carousel images for Prince Bothara
       return [
-        'https://picsum.photos/800/600?random=spjimr-1-0',
-        'https://picsum.photos/800/600?random=spjimr-1-1',
-        'https://picsum.photos/800/600?random=spjimr-1-2'
+        '/lovable-uploads/8d56de29-d945-4c88-9c5f-e515fd3da5ce.png',
+        '/lovable-uploads/9447302c-88f1-46a0-957d-df814e4d1815.png',
+        '/lovable-uploads/f90dece1-1fc3-4033-9dfa-382e2d63fbfa.png'
       ];
     } else {
       // Placeholder images for other alumni
