@@ -83,6 +83,20 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/b659fd39-184c-418d-a04c-f8d4a23d9b63.png',
         '/lovable-uploads/7bb53ca6-9411-4e81-afc6-4eb808d8cf8d.png'
       ];
+    } else if (id === 'ramjas-1') {
+      // Carousel images for Vansh Kumar Sharma - need to add the actual uploaded images
+      return [
+        'https://picsum.photos/800/600?random=ramjas-1-0',
+        'https://picsum.photos/800/600?random=ramjas-1-1',
+        'https://picsum.photos/800/600?random=ramjas-1-2'
+      ];
+    } else if (id === 'spjimr-1') {
+      // Carousel images for Prince Bothara - need to add the actual uploaded images
+      return [
+        'https://picsum.photos/800/600?random=spjimr-1-0',
+        'https://picsum.photos/800/600?random=spjimr-1-1',
+        'https://picsum.photos/800/600?random=spjimr-1-2'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);
@@ -129,13 +143,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               />
             </div>
             
-            {/* Info section - plain white background */}
+            {/* Info section - plain white background with improved text contrast */}
             <div className="h-[40%] p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
               <div>
-                <h3 className="text-lg font-serif font-medium line-clamp-1">{name}</h3>
-                <p className="text-sm text-gray-500 mt-1 line-clamp-2">{college}</p>
+                <h3 className="text-lg font-serif font-medium line-clamp-1 text-gray-900">{name}</h3>
+                <p className="text-sm text-gray-600 mt-1 line-clamp-2">{college}</p>
               </div>
-              <p className="text-sm font-medium line-clamp-2 mt-1">{role}</p>
+              <p className="text-sm font-medium line-clamp-2 mt-2 text-gray-900">{role}</p>
             </div>
           </div>
         </AspectRatio>
