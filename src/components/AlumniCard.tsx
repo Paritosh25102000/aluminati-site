@@ -84,11 +84,11 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/7bb53ca6-9411-4e81-afc6-4eb808d8cf8d.png'
       ];
     } else if (id === 'ramjas-1') {
-      // Carousel images for Vansh Kumar Sharma - need to add the actual uploaded images
+      // Correct carousel images for Vansh Kumar Sharma
       return [
-        'https://picsum.photos/800/600?random=ramjas-1-0',
-        'https://picsum.photos/800/600?random=ramjas-1-1',
-        'https://picsum.photos/800/600?random=ramjas-1-2'
+        '/lovable-uploads/64297966-9970-4616-927b-3743f1431e90.png',
+        '/lovable-uploads/9a90de7d-3180-4499-8b79-64a70fceae59.png',
+        '/lovable-uploads/026b4b9a-5dd8-49df-9cde-9b684a992741.png'
       ];
     } else if (id === 'spjimr-1') {
       // Carousel images for Prince Bothara - need to add the actual uploaded images
@@ -117,7 +117,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         onClick={handleCardClick}
         style={{ transform: 'translateZ(0)' }} // Hardware acceleration for smoother animations
       >
-        <AspectRatio ratio={3/4} className="bg-white h-full">
+        <AspectRatio ratio={3/5} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
             {/* College logo badge - Using Avatar component for perfect circles */}
             <div className="absolute top-4 right-4 z-10">
@@ -134,7 +134,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
             </div>
             
             {/* Photo with optimized rendering */}
-            <div className="h-[60%] overflow-hidden">
+            <div className="h-[65%] overflow-hidden">
               <img 
                 src={photo} 
                 alt={name} 
@@ -144,12 +144,12 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
             </div>
             
             {/* Info section - plain white background with improved text contrast */}
-            <div className="h-[40%] p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
+            <div className="h-[35%] p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
               <div>
-                <h3 className="text-lg font-serif font-medium line-clamp-1 text-gray-900">{name}</h3>
-                <p className="text-sm text-gray-600 mt-1 line-clamp-2">{college}</p>
+                <h3 className="text-lg font-serif font-medium line-clamp-1 text-gray-900 mb-1">{name}</h3>
+                <p className="text-sm text-gray-600 line-clamp-2 mb-2">{college}</p>
               </div>
-              <p className="text-sm font-medium line-clamp-2 mt-2 text-gray-900">{role}</p>
+              <p className="text-sm font-medium line-clamp-2 text-gray-900">{role}</p>
             </div>
           </div>
         </AspectRatio>
