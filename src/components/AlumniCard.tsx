@@ -104,6 +104,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/fef4b074-97ba-4f65-bdf5-a75916c67703.png',
         '/lovable-uploads/fda502f6-9dc1-4761-b0b2-cd3d297bde3f.png'
       ];
+    } else if (id === 'nit-surathkal-1') {
+      // Correct carousel images for Kedar Joshi
+      return [
+        '/lovable-uploads/615cfb39-d53a-40ce-9e93-1e1a7cc7889d.png',
+        '/lovable-uploads/48f5ed0b-69f5-4f34-8b19-85a7c8441fa1.png',
+        '/lovable-uploads/0f1877c2-a9e7-4b5d-b731-33a9e86198a2.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);

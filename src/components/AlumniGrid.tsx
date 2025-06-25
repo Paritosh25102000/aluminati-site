@@ -222,7 +222,7 @@ const allAlumni: Alumnus[] = [
   {
     id: 'nit-surathkal-1',
     name: 'Kedar Joshi',
-    photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/f6329f25-1375-41ca-8331-b3e438c41f9f.png',
     college: 'National Institute of Technology Karnataka',
     collegeId: 'nit-surathkal',
     collegeLogo: '/lovable-uploads/NIT.png',
