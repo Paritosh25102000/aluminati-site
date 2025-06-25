@@ -97,6 +97,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/9447302c-88f1-46a0-957d-df814e4d1815.png',
         '/lovable-uploads/f90dece1-1fc3-4033-9dfa-382e2d63fbfa.png'
       ];
+    } else if (id === 'mdi-1') {
+      // Correct carousel images for Mehak Rathi
+      return [
+        '/lovable-uploads/03a1e859-7b7f-4942-bbae-b9aec649e134.png',
+        '/lovable-uploads/fef4b074-97ba-4f65-bdf5-a75916c67703.png',
+        '/lovable-uploads/fda502f6-9dc1-4761-b0b2-cd3d297bde3f.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);

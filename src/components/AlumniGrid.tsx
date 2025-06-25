@@ -1,4 +1,3 @@
-
 import React from 'react';
 import AlumniCard from './AlumniCard';
 
@@ -205,7 +204,7 @@ const allAlumni: Alumnus[] = [
   {
     id: 'mdi-1',
     name: 'Mehak Rathi',
-    photo: 'https://images.unsplash.com/photo-1494790108755-2616b332c3c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/8395b746-c7c4-4b99-8c13-381da818eb8f.png',
     college: 'Management Development Institute',
     collegeId: 'mdi',
     collegeLogo: '/lovable-uploads/MDI.jpeg',
