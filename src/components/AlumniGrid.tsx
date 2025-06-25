@@ -258,7 +258,7 @@ const allAlumni: Alumnus[] = [
   {
     id: 'xlri-1',
     name: 'Mansi Tyagi',
-    photo: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/8f2a9d6b-4c7e-3f1a-9b5d-2e8c6f4a7b91.png',
     college: 'Xavier School of Management',
     collegeId: 'xlri',
     collegeLogo: '/lovable-uploads/XLRI.jpeg',
