@@ -121,9 +121,9 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
     } else if (id === 'xlri-1') {
       // XLRI testimonial carousel images for Mansi Tyagi
       return [
-        '/lovable-uploads/b9c41e64-1a84-4e9f-b5a6-8c7d3f2e8a19.png',
-        '/lovable-uploads/7a3b6c95-2d8f-4e1a-9b5c-6f4e8d7a2c31.png',
-        '/lovable-uploads/4e9f2a8b-6c5d-3f1e-8a7b-9c4d2e6f8a51.png'
+        '/lovable-uploads/6c93ec70-2976-4f93-81df-fb06d64eb8f3.png',
+        '/lovable-uploads/d6697e04-6d49-4895-9685-180bbd980b4f.png',
+        '/lovable-uploads/81a8d6e9-4d3f-46e6-81d6-98a529f9fbe1.png'
       ];
     } else {
       // Placeholder images for other alumni

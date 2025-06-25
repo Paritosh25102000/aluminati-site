@@ -17,7 +17,6 @@ const Navbar: React.FC = () => {
           <div className="flex space-x-10">
             <Link to="/" className="text-sm uppercase tracking-wider">Home</Link>
             <Link to="/about" className="text-sm uppercase tracking-wider">About</Link>
-            <Link to="/colleges" className="text-sm uppercase tracking-wider">Colleges</Link>
           </div>
           
           <button 

@@ -1,3 +1,4 @@
+
 import React from 'react';
 import AlumniCard from './AlumniCard';
 
@@ -258,7 +259,7 @@ const allAlumni: Alumnus[] = [
   {
     id: 'xlri-1',
     name: 'Mansi Tyagi',
-    photo: '/lovable-uploads/8f2a9d6b-4c7e-3f1a-9b5d-2e8c6f4a7b91.png',
+    photo: '/lovable-uploads/110bca40-f3c3-4aa9-9089-e59c4ad41a1e.png',
     college: 'Xavier School of Management',
     collegeId: 'xlri',
     collegeLogo: '/lovable-uploads/XLRI.jpeg',
