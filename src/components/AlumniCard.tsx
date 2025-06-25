@@ -111,6 +111,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/48f5ed0b-69f5-4f34-8b19-85a7c8441fa1.png',
         '/lovable-uploads/0f1877c2-a9e7-4b5d-b731-33a9e86198a2.png'
       ];
+    } else if (id === 'isb-1') {
+      // ISB testimonial carousel images for Saksham Bhatia
+      return [
+        '/lovable-uploads/caa6d9d8-b57d-48b3-b6a8-9d3a737dfb0f.png',
+        '/lovable-uploads/0bf25421-d360-4115-b5f6-781ca6a1579b.png',
+        '/lovable-uploads/a8d968b6-daac-4bd8-8937-422eb39c79f3.png'
+      ];
     } else {
       // Placeholder images for other alumni
       return pdfPages.map((_, index) => `https://picsum.photos/800/600?random=${id}-${index}`);

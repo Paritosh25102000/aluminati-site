@@ -240,10 +240,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'isb-1',
     name: 'Saksham Bhatia',
-    photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    photo: '/lovable-uploads/995f43b7-f6ea-4665-9384-96209126f33b.png',
     college: 'Indian School of Business',
     collegeId: 'isb',
-    collegeLogo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80',
+    collegeLogo: '/lovable-uploads/dc3aa30f-234f-40f9-999c-44fc35085fef.png',
     role: 'Consultant @ McKinsey & Company',
     pdfPages: [
       `<h2>Saksham Bhatia</h2>
