@@ -150,7 +150,6 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
                 decoding="async"
                 className="w-full h-full object-cover transform transition-transform duration-300 will-change-transform group-hover:scale-105"
                 style={{ 
-                  imageRendering: 'optimizeQuality',
                   contentVisibility: 'auto'
                 }}
               />
