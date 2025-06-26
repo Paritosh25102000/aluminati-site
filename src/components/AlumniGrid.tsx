@@ -93,7 +93,6 @@ const allAlumni: Alumnus[] = [
       <p>Kislaya has shown exceptional leadership skills and strategic thinking in his role, contributing to key business transformation projects.</p>`
     ]
   },
-  // New alumni additions
   {
     id: 'mit-wpu-1',
     name: 'Nandini Joshi',
@@ -272,6 +271,25 @@ const allAlumni: Alumnus[] = [
       <p>Currently working as a Management Trainee at Deutsche Bank, where she is developing expertise in investment banking and financial markets.</p>`,
       `<h2>Financial Expertise</h2>
       <p>Focused on building skills in financial analysis, risk management, and client relationship management in the banking sector.</p>`
+    ]
+  },
+  // New alumni: Rohit Saini
+  {
+    id: 'iisc-1',
+    name: 'Rohit Saini',
+    photo: '/lovable-uploads/d534377b-1cbf-4b7b-a728-216aad678950.png',
+    college: 'Indian Institute of Science',
+    collegeId: 'iisc',
+    collegeLogo: '/lovable-uploads/77138a05-5c94-4364-84cc-881919229d8f.png',
+    role: 'Senior AVP @ Wells Fargo',
+    pdfPages: [
+      `<h2>Rohit Saini</h2>
+      <p>Master's in Management Graduate</p>
+      <p>Rohit completed his Master's in Management from the Indian Institute of Science, one of India's premier research institutions.</p>`,
+      `<h2>Career Journey</h2>
+      <p>Currently working as Senior Assistant Vice President at Wells Fargo, where he leads strategic initiatives and manages high-impact financial projects.</p>`,
+      `<h2>Leadership Excellence</h2>
+      <p>Rohit has demonstrated exceptional leadership in the financial services sector, driving innovation and managing cross-functional teams to deliver outstanding results.</p>`
     ]
   }
 ];

@@ -100,6 +100,11 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/6c93ec70-2976-4f93-81df-fb06d64eb8f3.png',
         '/lovable-uploads/d6697e04-6d49-4895-9685-180bbd980b4f.png',
         '/lovable-uploads/81a8d6e9-4d3f-46e6-81d6-98a529f9fbe1.png'
+      ],
+      'iisc-1': [
+        '/lovable-uploads/ca86676c-5a88-458f-8c10-b1d4f365394c.png',
+        '/lovable-uploads/adde5f74-1226-41d9-8a27-7ab3a0154431.png',
+        '/lovable-uploads/143661d7-92a7-4b9b-9905-445a878d154e.png'
       ]
     };
     
