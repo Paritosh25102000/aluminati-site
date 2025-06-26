@@ -8,13 +8,13 @@ const Navbar: React.FC = () => {
 
   return (
     <>
-      <nav className="py-4 px-8 bg-black text-white">
+      <nav className="py-2 md:py-3 px-8 bg-black text-white">
         <div className="container-custom flex justify-between items-center">
           <Link to="/" className="flex items-center">
             <img 
               src="/lovable-uploads/4bdc985d-80cf-4c5e-9a20-cfbf6984dfdc.png" 
               alt="Aluminati Logo" 
-              className="h-8 md:h-10"
+              className="h-12 md:h-14 lg:h-16 w-auto object-contain"
             />
           </Link>
           
