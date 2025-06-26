@@ -1,4 +1,3 @@
-
 import React, { useState, useMemo, useCallback } from 'react';
 import { AspectRatio } from './ui/aspect-ratio';
 import AlumImageModal from './AlumImageModal';
@@ -105,6 +104,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
         '/lovable-uploads/ca86676c-5a88-458f-8c10-b1d4f365394c.png',
         '/lovable-uploads/adde5f74-1226-41d9-8a27-7ab3a0154431.png',
         '/lovable-uploads/143661d7-92a7-4b9b-9905-445a878d154e.png'
+      ],
+      'columbia-1': [
+        '/lovable-uploads/4325c344-8dc1-49ad-a543-23d583972d08.png',
+        '/lovable-uploads/859ba86b-a26d-4c6c-a32b-cd8bb46cac73.png',
+        '/lovable-uploads/fcb2a6c5-044e-4624-b3a2-e93cf2d3c8d0.png',
+        '/lovable-uploads/7bc8057a-433a-418f-a535-ba8ec98d3f4f.png',
+        '/lovable-uploads/8e192729-77e8-404c-bae0-4ed479777a45.png'
       ]
     };
     

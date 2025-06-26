@@ -273,7 +273,6 @@ const allAlumni: Alumnus[] = [
       <p>Focused on building skills in financial analysis, risk management, and client relationship management in the banking sector.</p>`
     ]
   },
-  // New alumni: Rohit Saini
   {
     id: 'iisc-1',
     name: 'Rohit Saini',
@@ -290,6 +289,25 @@ const allAlumni: Alumnus[] = [
       <p>Currently working as Senior Assistant Vice President at Wells Fargo, where he leads strategic initiatives and manages high-impact financial projects.</p>`,
       `<h2>Leadership Excellence</h2>
       <p>Rohit has demonstrated exceptional leadership in the financial services sector, driving innovation and managing cross-functional teams to deliver outstanding results.</p>`
+    ]
+  },
+  // New alumni: Abhik Biswas
+  {
+    id: 'columbia-1',
+    name: 'Abhik Biswas',
+    photo: '/lovable-uploads/4325c344-8dc1-49ad-a543-23d583972d08.png',
+    college: 'Columbia University',
+    collegeId: 'columbia',
+    collegeLogo: '/lovable-uploads/859ba86b-a26d-4c6c-a32b-cd8bb46cac73.png',
+    role: 'Senior Data Scientist @ Prudential Financial',
+    pdfPages: [
+      `<h2>Abhik Biswas</h2>
+      <p>MS in Data Science Graduate</p>
+      <p>Abhik completed his MS in Data Science from Columbia University, focusing on advanced machine learning and statistical modeling techniques.</p>`,
+      `<h2>Professional Journey</h2>
+      <p>Currently working as Senior Data Scientist at Prudential Financial, where he leads data-driven initiatives and develops predictive models for risk assessment and customer analytics.</p>`,
+      `<h2>Technical Expertise</h2>
+      <p>Abhik specializes in deep learning, natural language processing, and big data analytics, contributing to innovative solutions in the financial services industry.</p>`
     ]
   }
 ];
