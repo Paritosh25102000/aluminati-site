@@ -74,37 +74,37 @@ const AlumImageModal: React.FC<AlumImageModalProps> = ({
         onClick={onClose}
       />
       
-      {/* Modal content */}
-      <div className="relative z-10 w-full h-full max-w-6xl max-h-[90vh] mx-4 md:mx-8 flex items-center justify-center">
-        <div className="relative w-full h-full md:h-auto bg-white rounded-lg overflow-hidden shadow-2xl">
+      {/* Modal content - improved mobile sizing */}
+      <div className="relative z-10 w-full h-full max-w-4xl max-h-[85vh] mx-2 md:mx-8 flex items-center justify-center">
+        <div className="relative w-full h-full md:h-auto bg-white rounded-none md:rounded-lg overflow-hidden shadow-2xl">
           {/* Close button */}
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 z-20 p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+            className="absolute top-2 right-2 md:top-4 md:right-4 z-20 p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
           >
-            <X size={20} />
+            <X size={18} className="md:w-5 md:h-5" />
           </button>
 
-          {/* Navigation buttons */}
+          {/* Navigation buttons - improved mobile positioning */}
           {images.length > 1 && (
             <>
               <button
                 onClick={handlePrevious}
-                className="absolute left-4 top-1/2 -translate-y-1/2 z-20 p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+                className="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 z-20 p-1.5 md:p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
               >
-                <ChevronLeft size={20} />
+                <ChevronLeft size={18} className="md:w-5 md:h-5" />
               </button>
               <button
                 onClick={handleNext}
-                className="absolute right-4 top-1/2 -translate-y-1/2 z-20 p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+                className="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 z-20 p-1.5 md:p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
               >
-                <ChevronRight size={20} />
+                <ChevronRight size={18} className="md:w-5 md:h-5" />
               </button>
             </>
           )}
 
           {/* Image container - optimized for mobile */}
-          <div className="w-full h-full md:h-[80vh] flex items-center justify-center bg-gray-50">
+          <div className="w-full h-full md:h-[70vh] flex items-center justify-center bg-gray-50">
             <img
               src={images[currentImageIndex]}
               alt={`${name} - Image ${currentImageIndex + 1}`}
@@ -113,9 +113,9 @@ const AlumImageModal: React.FC<AlumImageModalProps> = ({
             />
           </div>
 
-          {/* Image counter */}
+          {/* Image counter - improved mobile positioning */}
           {images.length > 1 && (
-            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/70 text-white px-3 py-1 rounded-full text-sm">
+            <div className="absolute bottom-2 md:bottom-4 left-1/2 -translate-x-1/2 bg-black/70 text-white px-2 md:px-3 py-1 rounded-full text-xs md:text-sm">
               {currentImageIndex + 1} / {images.length}
             </div>
           )}

@@ -23,20 +23,7 @@ const Index: React.FC = () => {
     <div className="min-h-screen flex flex-col">
       <Navbar />
       
-      {/* Hero section with black background and logo */}
-      <div className="bg-black text-white">
-        <div className="container-custom flex-grow">
-          <div className="py-16 md:py-24 lg:py-32 flex items-center justify-center">
-            <img 
-              src="/lovable-uploads/4df98129-c3f4-425b-9fe7-df5aa3d2f63e.png" 
-              alt="Aluminati Logo" 
-              className="w-48 md:w-64 lg:w-80 h-auto"
-            />
-          </div>
-        </div>
-      </div>
-      
-      {/* Alumni grid section */}
+      {/* Alumni grid section - removed hero section gap */}
       <div className="bg-white flex-grow">
         <div className="container-custom">
           <div className="py-8 md:py-12">

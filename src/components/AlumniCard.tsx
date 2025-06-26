@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { AspectRatio } from './ui/aspect-ratio';
 import AlumImageModal from './AlumImageModal';
@@ -146,9 +147,9 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
       >
         <AspectRatio ratio={3/4} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
-            {/* College logo badge */}
-            <div className="absolute top-3 right-3 z-10">
-              <Avatar className="w-8 h-8 md:w-10 md:h-10 border-2 border-white shadow-sm">
+            {/* College logo badge - smaller on mobile */}
+            <div className="absolute top-2 md:top-3 right-2 md:right-3 z-10">
+              <Avatar className="w-6 h-6 md:w-8 md:h-8 lg:w-10 lg:h-10 border-2 border-white shadow-sm">
                 <AvatarImage 
                   src={collegeLogo} 
                   alt={`${college} Logo`} 
@@ -170,11 +171,11 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               />
             </div>
             
-            {/* Info section */}
-            <div className="h-[35%] p-3 md:p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
+            {/* Info section - improved mobile spacing */}
+            <div className="h-[35%] p-2 md:p-3 lg:p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
               <div>
-                <h3 className="text-base md:text-lg font-serif font-medium line-clamp-1 text-gray-900 mb-1">{name}</h3>
-                <p className="text-xs md:text-sm text-gray-600 line-clamp-2 mb-2">{college}</p>
+                <h3 className="text-sm md:text-base lg:text-lg font-serif font-medium line-clamp-1 text-gray-900 mb-1">{name}</h3>
+                <p className="text-xs md:text-sm text-gray-600 line-clamp-2 mb-1 md:mb-2">{college}</p>
               </div>
               <p className="text-xs md:text-sm font-medium line-clamp-2 text-gray-900">{role}</p>
             </div>

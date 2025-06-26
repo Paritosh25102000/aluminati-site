@@ -8,20 +8,24 @@ const Navbar: React.FC = () => {
 
   return (
     <>
-      <nav className="py-6 px-8 border-b border-gray-200">
+      <nav className="py-4 px-8 bg-black text-white">
         <div className="container-custom flex justify-between items-center">
-          <Link to="/" className="font-serif text-2xl tracking-tight font-medium">
-            Aluminati
+          <Link to="/" className="flex items-center">
+            <img 
+              src="/lovable-uploads/4bdc985d-80cf-4c5e-9a20-cfbf6984dfdc.png" 
+              alt="Aluminati Logo" 
+              className="h-8 md:h-10"
+            />
           </Link>
           
           <div className="flex space-x-10">
-            <Link to="/" className="text-sm uppercase tracking-wider">Home</Link>
-            <Link to="/about" className="text-sm uppercase tracking-wider">About</Link>
+            <Link to="/" className="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors">Home</Link>
+            <Link to="/about" className="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors">About</Link>
           </div>
           
           <button 
             onClick={() => setIsRecommendModalOpen(true)}
-            className="border border-black px-5 py-2 text-xs uppercase tracking-wider transition-all duration-300 hover:bg-black hover:text-white"
+            className="border border-white px-5 py-2 text-xs uppercase tracking-wider transition-all duration-300 hover:bg-white hover:text-black"
           >
             Recommend an Alum
           </button>
