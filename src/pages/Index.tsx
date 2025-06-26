@@ -20,26 +20,33 @@ const Index: React.FC = () => {
   }, []);
 
   return (
-    <div className="min-h-screen flex flex-col dynamic-gradient-bg">
+    <div className="min-h-screen flex flex-col">
       <Navbar />
       
-      <div className="container-custom flex-grow">
-        <div className="py-24 md:py-32 max-w-4xl">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-serif leading-tight fade-in">
-            Uncover the Aluminati.
-          </h1>
-          <p className="text-xl md:text-2xl mt-8 max-w-2xl text-gray-700 fade-in" style={{animationDelay: '0.2s'}}>
-            Discover the legends.
-          </p>
-        </div>
-        
-        <div className="py-12">
-          <h2 className="text-xl font-serif mb-12">Explore noteworthy alumni</h2>
-          <AlumniGrid />
+      {/* Hero section with black background and logo */}
+      <div className="bg-black text-white">
+        <div className="container-custom flex-grow">
+          <div className="py-16 md:py-24 lg:py-32 flex items-center justify-center">
+            <img 
+              src="/lovable-uploads/4df98129-c3f4-425b-9fe7-df5aa3d2f63e.png" 
+              alt="Aluminati Logo" 
+              className="w-48 md:w-64 lg:w-80 h-auto"
+            />
+          </div>
         </div>
       </div>
       
-      <footer className="border-t border-gray-200 py-8">
+      {/* Alumni grid section */}
+      <div className="bg-white flex-grow">
+        <div className="container-custom">
+          <div className="py-8 md:py-12">
+            <h2 className="text-xl font-serif mb-8 md:mb-12">Alum in Focus Series</h2>
+            <AlumniGrid />
+          </div>
+        </div>
+      </div>
+      
+      <footer className="border-t border-gray-200 py-8 bg-white">
         <div className="container-custom">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-sm text-gray-500">© 2025 Aluminati. All rights reserved.</p>

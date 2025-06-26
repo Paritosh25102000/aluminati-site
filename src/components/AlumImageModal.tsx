@@ -1,6 +1,6 @@
 
-import React from 'react';
-import { Dialog, DialogContent } from "@/components/ui/dialog";
+import React, { useState, useEffect } from 'react';
+import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface AlumImageModalProps {
   isOpen: boolean;
@@ -9,28 +9,119 @@ interface AlumImageModalProps {
   name: string;
 }
 
-const AlumImageModal: React.FC<AlumImageModalProps> = ({ 
-  isOpen, 
-  onClose, 
-  images, 
-  name 
+const AlumImageModal: React.FC<AlumImageModalProps> = ({
+  isOpen,
+  onClose,
+  images,
+  name
 }) => {
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  useEffect(() => {
+    if (isOpen) {
+      setCurrentImageIndex(0);
+    }
+  }, [isOpen]);
+
+  useEffect(() => {
+    if (isOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+
+    return () => {
+      document.body.style.overflow = 'unset';
+    };
+  }, [isOpen]);
+
+  const handlePrevious = () => {
+    setCurrentImageIndex((prev) => 
+      prev > 0 ? prev - 1 : images.length - 1
+    );
+  };
+
+  const handleNext = () => {
+    setCurrentImageIndex((prev) => 
+      prev < images.length - 1 ? prev + 1 : 0
+    );
+  };
+
+  const handleKeyDown = (e: KeyboardEvent) => {
+    if (e.key === 'Escape') {
+      onClose();
+    } else if (e.key === 'ArrowLeft') {
+      handlePrevious();
+    } else if (e.key === 'ArrowRight') {
+      handleNext();
+    }
+  };
+
+  useEffect(() => {
+    if (isOpen) {
+      document.addEventListener('keydown', handleKeyDown);
+      return () => document.removeEventListener('keydown', handleKeyDown);
+    }
+  }, [isOpen]);
+
+  if (!isOpen) return null;
+
   return (
-    <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
-      <DialogContent className="max-w-[90vw] sm:max-w-[80vw] md:max-w-[85vw] lg:max-w-[90vw] p-1 sm:p-2 bg-background/80 backdrop-blur-lg border-none">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-4">
-          {images.map((image, index) => (
-            <div key={index} className="w-full overflow-hidden rounded-lg">
-              <img 
-                src={image} 
-                alt={`${name} - Image ${index + 1}`} 
-                className="w-full h-auto"
-              />
+    <div className="fixed inset-0 z-50 flex items-center justify-center">
+      {/* Backdrop */}
+      <div 
+        className="absolute inset-0 bg-black/80 backdrop-blur-sm"
+        onClick={onClose}
+      />
+      
+      {/* Modal content */}
+      <div className="relative z-10 w-full h-full max-w-6xl max-h-[90vh] mx-4 md:mx-8 flex items-center justify-center">
+        <div className="relative w-full h-full md:h-auto bg-white rounded-lg overflow-hidden shadow-2xl">
+          {/* Close button */}
+          <button
+            onClick={onClose}
+            className="absolute top-4 right-4 z-20 p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+          >
+            <X size={20} />
+          </button>
+
+          {/* Navigation buttons */}
+          {images.length > 1 && (
+            <>
+              <button
+                onClick={handlePrevious}
+                className="absolute left-4 top-1/2 -translate-y-1/2 z-20 p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+              >
+                <ChevronLeft size={20} />
+              </button>
+              <button
+                onClick={handleNext}
+                className="absolute right-4 top-1/2 -translate-y-1/2 z-20 p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+              >
+                <ChevronRight size={20} />
+              </button>
+            </>
+          )}
+
+          {/* Image container - optimized for mobile */}
+          <div className="w-full h-full md:h-[80vh] flex items-center justify-center bg-gray-50">
+            <img
+              src={images[currentImageIndex]}
+              alt={`${name} - Image ${currentImageIndex + 1}`}
+              className="w-full h-full object-contain max-h-full"
+              loading="lazy"
+            />
+          </div>
+
+          {/* Image counter */}
+          {images.length > 1 && (
+            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/70 text-white px-3 py-1 rounded-full text-sm">
+              {currentImageIndex + 1} / {images.length}
             </div>
-          ))}
+          )}
         </div>
-      </DialogContent>
-    </Dialog>
+      </div>
+    </div>
   );
 };
 

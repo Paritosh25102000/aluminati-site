@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { AspectRatio } from './ui/aspect-ratio';
 import AlumImageModal from './AlumImageModal';
@@ -143,17 +142,17 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
       <Card 
         className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer group h-full bg-white"
         onClick={handleCardClick}
-        style={{ transform: 'translateZ(0)' }} // Hardware acceleration for smoother animations
+        style={{ transform: 'translateZ(0)' }}
       >
-        <AspectRatio ratio={3/5} className="bg-white h-full">
+        <AspectRatio ratio={3/4} className="bg-white h-full">
           <div className="relative h-full flex flex-col">
-            {/* College logo badge - Using Avatar component for perfect circles */}
-            <div className="absolute top-4 right-4 z-10">
-              <Avatar className="w-12 h-12 border-2 border-white shadow-sm">
+            {/* College logo badge */}
+            <div className="absolute top-3 right-3 z-10">
+              <Avatar className="w-8 h-8 md:w-10 md:h-10 border-2 border-white shadow-sm">
                 <AvatarImage 
                   src={collegeLogo} 
                   alt={`${college} Logo`} 
-                  className="object-cover" // Changed from object-contain to object-cover to fill the circle
+                  className="object-cover"
                 />
                 <AvatarFallback className="bg-white text-xs">
                   {collegeShortName.substring(0, 2)}
@@ -161,7 +160,7 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               </Avatar>
             </div>
             
-            {/* Photo with optimized rendering */}
+            {/* Photo */}
             <div className="h-[65%] overflow-hidden">
               <img 
                 src={photo} 
@@ -171,13 +170,13 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
               />
             </div>
             
-            {/* Info section - plain white background with improved text contrast */}
-            <div className="h-[35%] p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
+            {/* Info section */}
+            <div className="h-[35%] p-3 md:p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
               <div>
-                <h3 className="text-lg font-serif font-medium line-clamp-1 text-gray-900 mb-1">{name}</h3>
-                <p className="text-sm text-gray-600 line-clamp-2 mb-2">{college}</p>
+                <h3 className="text-base md:text-lg font-serif font-medium line-clamp-1 text-gray-900 mb-1">{name}</h3>
+                <p className="text-xs md:text-sm text-gray-600 line-clamp-2 mb-2">{college}</p>
               </div>
-              <p className="text-sm font-medium line-clamp-2 text-gray-900">{role}</p>
+              <p className="text-xs md:text-sm font-medium line-clamp-2 text-gray-900">{role}</p>
             </div>
           </div>
         </AspectRatio>
@@ -193,5 +192,4 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
   );
 };
 
-// Using React.memo to prevent unnecessary re-renders
 export default React.memo(AlumniCard);
