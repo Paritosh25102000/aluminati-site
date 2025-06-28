@@ -9,9 +9,6 @@ const About: React.FC = () => {
       
       <div className="container-custom flex-grow">
         <div className="py-24 md:py-32 max-w-4xl">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif leading-tight fade-in mb-16">
-            About Aluminati
-          </h1>
           
           <div className="prose prose-lg max-w-none">
             <p className="text-xl md:text-2xl mb-6 fade-in" style={{animationDelay: '0.2s'}}>
