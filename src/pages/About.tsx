@@ -23,11 +23,11 @@ const About: React.FC = () => {
             </p>
             
             <p className="text-xl md:text-2xl mb-6 fade-in" style={{animationDelay: '0.6s'}}>
-              The internet is noisy. Filled with polished lines and promises written to sell. Seniors try to help, but life gets in the way. Advice becomes rushed. Half-finished. Half-true.
+              The internet is noisy. Replete with rehearsed lines and lofty promises, all written to sell well, which hardly help you sail through. Seniors may be keen to help out, but life gets in the way. Advice is invariably rushed. Half-finished. Half-true.
             </p>
             
             <p className="text-xl md:text-2xl mb-6 fade-in" style={{animationDelay: '0.8s'}}>
-              I've seen it. Lived it. Watched others fall into the same trap. You figure out what matters only after it's too late to choose.
+              I've seen it, lived it, watched others fall into the same trap. You figure out what matters only after it's too late to make a choice.
             </p>
             
             <p className="text-xl md:text-2xl mb-6 fade-in" style={{animationDelay: '1.0s'}}>
@@ -35,7 +35,7 @@ const About: React.FC = () => {
             </p>
             
             <p className="text-xl md:text-2xl fade-in" style={{animationDelay: '1.2s'}}>
-              It won't sell you a dream. It'll show you what's real.
+              Aluminati won't sell you a dream. It'll show you what's real, and why and how you can still make the most of it rather than make a meal out of it.
             </p>
           </div>
         </div>

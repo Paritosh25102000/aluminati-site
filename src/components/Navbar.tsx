@@ -19,8 +19,8 @@ const Navbar: React.FC = () => {
           </Link>
           
           <div className="flex space-x-10">
-            <Link to="/" className="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors">Home</Link>
-            <Link to="/about" className="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors">About</Link>
+            <Link to="/" className="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors">Explore</Link>
+            <Link to="/about" className="text-sm uppercase tracking-wider hover:text-gray-300 transition-colors">Vision</Link>
           </div>
           
           <button 
