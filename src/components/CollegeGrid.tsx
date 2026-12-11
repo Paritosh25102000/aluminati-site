@@ -10,16 +10,16 @@ interface College {
 }
 
 const colleges: College[] = [
-  { id: 'iimb', name: 'Indian Institute of Management Bangalore', shortName: 'IIMB', logo: '/lovable-uploads/IIMB.png' },
-  { id: 'iiml', name: 'Indian Institute of Management Lucknow', shortName: 'IIML', logo: '/lovable-uploads/IIML.jpeg' },
-  { id: 'iimv', name: 'Indian Institute of Management Visakhapatnam', shortName: 'IIMV', logo: '/lovable-uploads/IIMV.png' },
-  { id: 'iima', name: 'Indian Institute of Management Ahmedabad', shortName: 'IIMA', logo: '/lovable-uploads/IIMA.png' },
-  { id: 'spjimr', name: 'S.P. Jain Institute of Management and Research', shortName: 'SPJIMR', logo: '/lovable-uploads/SPJIMR.jpg' },
-  { id: 'mdi', name: 'Management Development Institute', shortName: 'MDI', logo: '/lovable-uploads/MDI.jpeg' },
-  { id: 'xlri', name: 'Xavier School of Management', shortName: 'XLRI', logo: '/lovable-uploads/XLRI.jpeg' },
-  { id: 'nit', name: 'National Institute of Technology', shortName: 'NIT', logo: '/lovable-uploads/NIT.png' },
-  { id: 'iit', name: 'Indian Institute of Technology', shortName: 'IIT', logo: '/lovable-uploads/IIT.png' },
-  { id: 'bits', name: 'Birla Institute of Technology and Science', shortName: 'BITS', logo: '/lovable-uploads/BITS.jpg' },
+  { id: 'iimb', name: 'Indian Institute of Management Bangalore', shortName: 'IIMB', logo: `${import.meta.env.BASE_URL}lovable-uploads/IIMB.png` },
+  { id: 'iiml', name: 'Indian Institute of Management Lucknow', shortName: 'IIML', logo: `${import.meta.env.BASE_URL}lovable-uploads/IIML.jpeg` },
+  { id: 'iimv', name: 'Indian Institute of Management Visakhapatnam', shortName: 'IIMV', logo: `${import.meta.env.BASE_URL}lovable-uploads/IIMV.png` },
+  { id: 'iima', name: 'Indian Institute of Management Ahmedabad', shortName: 'IIMA', logo: `${import.meta.env.BASE_URL}lovable-uploads/IIMA.png` },
+  { id: 'spjimr', name: 'S.P. Jain Institute of Management and Research', shortName: 'SPJIMR', logo: `${import.meta.env.BASE_URL}lovable-uploads/SPJIMR.jpg` },
+  { id: 'mdi', name: 'Management Development Institute', shortName: 'MDI', logo: `${import.meta.env.BASE_URL}lovable-uploads/MDI.jpeg` },
+  { id: 'xlri', name: 'Xavier School of Management', shortName: 'XLRI', logo: `${import.meta.env.BASE_URL}lovable-uploads/XLRI.jpeg` },
+  { id: 'nit', name: 'National Institute of Technology', shortName: 'NIT', logo: `${import.meta.env.BASE_URL}lovable-uploads/NIT.png` },
+  { id: 'iit', name: 'Indian Institute of Technology', shortName: 'IIT', logo: `${import.meta.env.BASE_URL}lovable-uploads/IIT.png` },
+  { id: 'bits', name: 'Birla Institute of Technology and Science', shortName: 'BITS', logo: `${import.meta.env.BASE_URL}lovable-uploads/BITS.jpg` },
 ];
 
 const CollegeGrid: React.FC = () => {

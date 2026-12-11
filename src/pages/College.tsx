@@ -30,7 +30,7 @@ const colleges: College[] = [
   {
     id: 'iimb',
     name: 'Indian Institute of Management Bangalore',
-    logo: '/lovable-uploads/IIMB.png',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/IIMB.png`,
     shortName: 'IIMB',
     description: 'IIM Bangalore is a public business school located in Bangalore, Karnataka, India. Founded in 1973, it is the third IIM to be established, after IIM Calcutta and IIM Ahmedabad.',
     established: '1973',
@@ -40,13 +40,13 @@ const colleges: College[] = [
       {
         id: 'iimb-1',
         name: 'Akansha Chachra',
-        photo: '/lovable-uploads/4f42a3e3-c4b2-4284-b3fa-433c7b04bd5d.png',
+        photo: `${import.meta.env.BASE_URL}lovable-uploads/4f42a3e3-c4b2-4284-b3fa-433c7b04bd5d.png`,
         role: 'Management Trainee @ HUL',
         pdfPages: [
           // We'll replace these with actual images in the AlumniCard component
-          '/lovable-uploads/969a824c-fb60-4498-9393-beb78f181d77.png',
-          '/lovable-uploads/a7613b92-49dc-4746-a16a-dcad5692b787.png',
-          '/lovable-uploads/829d5e66-5ccd-4a9a-8637-1dbdb604e7f1.png'
+          `${import.meta.env.BASE_URL}lovable-uploads/969a824c-fb60-4498-9393-beb78f181d77.png`,
+          `${import.meta.env.BASE_URL}lovable-uploads/a7613b92-49dc-4746-a16a-dcad5692b787.png`,
+          `${import.meta.env.BASE_URL}lovable-uploads/829d5e66-5ccd-4a9a-8637-1dbdb604e7f1.png`
         ]
       }
     ]
@@ -54,7 +54,7 @@ const colleges: College[] = [
   {
     id: 'iimv',
     name: 'Indian Institute of Management Visakhapatnam',
-    logo: '/lovable-uploads/IIMV.png',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/IIMV.png`,
     shortName: 'IIMV',
     description: 'IIM Visakhapatnam is a public business school located in Visakhapatnam, Andhra Pradesh, India. It was established in 2015 as one of the six new IIMs announced under the Union Budget of India.',
     established: '2015',
@@ -64,7 +64,7 @@ const colleges: College[] = [
       {
         id: 'iimv-1',
         name: 'Tamanna Mankotia',
-        photo: '/lovable-uploads/ae1f2802-86cc-49c4-be59-15436154809e.png',
+        photo: `${import.meta.env.BASE_URL}lovable-uploads/ae1f2802-86cc-49c4-be59-15436154809e.png`,
         role: 'Management Trainee @ Havells',
         pdfPages: [
           `<h2>Tamanna Mankotia</h2>
@@ -81,7 +81,7 @@ const colleges: College[] = [
   {
     id: 'iiml',
     name: 'Indian Institute of Management Lucknow',
-    logo: '/lovable-uploads/IIML.jpeg',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/IIML.jpeg`,
     shortName: 'IIML',
     description: 'IIM Lucknow is a public business school located in Lucknow, Uttar Pradesh, India. It was established in 1984 as the fourth IIM.',
     established: '1984',
@@ -91,7 +91,7 @@ const colleges: College[] = [
       {
         id: 'iiml-1',
         name: 'Tanya Bahl',
-        photo: '/lovable-uploads/cc0ecc8d-579c-4d8d-a79b-e5f958f80ad4.png',
+        photo: `${import.meta.env.BASE_URL}lovable-uploads/cc0ecc8d-579c-4d8d-a79b-e5f958f80ad4.png`,
         role: 'Management Trainee @ HUL',
         pdfPages: [
           `<h2>Tanya Bahl</h2>
@@ -108,7 +108,7 @@ const colleges: College[] = [
   {
     id: 'iima',
     name: 'Indian Institute of Management Ahmedabad',
-    logo: '/lovable-uploads/33a1d3a5-bb6e-41be-9072-475d1eb4b01d.png',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/33a1d3a5-bb6e-41be-9072-475d1eb4b01d.png`,
     shortName: 'IIMA',
     description: 'IIM Ahmedabad is a public business school located in Ahmedabad, Gujarat, India. It was the second IIM to be established, after IIM Calcutta.',
     established: '1961',
@@ -118,7 +118,7 @@ const colleges: College[] = [
       {
         id: 'iima-1',
         name: 'Kislaya',
-        photo: '/lovable-uploads/cff2b7b9-8029-4cb6-9e06-d2abe12e4fa8.png',
+        photo: `${import.meta.env.BASE_URL}lovable-uploads/cff2b7b9-8029-4cb6-9e06-d2abe12e4fa8.png`,
         role: 'Management Trainee @ TAS',
         pdfPages: [
           `<h2>Kislaya</h2>
@@ -135,7 +135,7 @@ const colleges: College[] = [
   {
     id: 'spjimr',
     name: 'S.P. Jain Institute of Management and Research',
-    logo: '/lovable-uploads/SPJIMR.jpg',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/SPJIMR.jpg`,
     shortName: 'SPJIMR',
     description: 'SPJIMR is a private business school located in Mumbai, Maharashtra, India. It was established in 1981 and is consistently ranked among the top business schools in India.',
     established: '1981',
@@ -162,7 +162,7 @@ const colleges: College[] = [
   {
     id: 'nit',
     name: 'National Institute of Technology',
-    logo: '/lovable-uploads/NIT.png',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/NIT.png`,
     shortName: 'NIT',
     description: 'NITs are a group of public engineering institutes in India. There are 31 NITs in India, and they are recognized as Institutes of National Importance.',
     established: 'Varies by NIT',
@@ -189,7 +189,7 @@ const colleges: College[] = [
   {
     id: 'mdi',
     name: 'Management Development Institute',
-    logo: '/lovable-uploads/MDI.jpeg',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/MDI.jpeg`,
     shortName: 'MDI',
     description: 'MDI Gurgaon is a private business school located in Gurgaon, Haryana, India. Established in 1973, it is one of the top-ranked business schools in India.',
     established: '1973',
@@ -216,7 +216,7 @@ const colleges: College[] = [
   {
     id: 'xlri',
     name: 'Xavier School of Management',
-    logo: '/lovable-uploads/XLRI.jpeg',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/XLRI.jpeg`,
     shortName: 'XLRI',
     description: 'XLRI Jamshedpur is a private business school located in Jamshedpur, Jharkhand, India. It was founded in 1949 and is the oldest business school in India.',
     established: '1949',
@@ -243,7 +243,7 @@ const colleges: College[] = [
   {
     id: 'iit',
     name: 'Indian Institute of Technology',
-    logo: '/lovable-uploads/IIT.png',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/IIT.png`,
     shortName: 'IIT',
     description: 'IITs are a group of autonomous public engineering institutes in India. There are 23 IITs in India, and they are recognized as Institutes of National Importance.',
     established: 'Varies by IIT',
@@ -270,7 +270,7 @@ const colleges: College[] = [
   {
     id: 'bits',
     name: 'Birla Institute of Technology and Science',
-    logo: '/lovable-uploads/BITS.jpg',
+    logo: `${import.meta.env.BASE_URL}lovable-uploads/BITS.jpg`,
     shortName: 'BITS',
     description: 'BITS Pilani is a private engineering and research institute in India. It has campuses in Pilani, Goa, and Hyderabad.',
     established: '1964',

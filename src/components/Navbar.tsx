@@ -12,7 +12,7 @@ const Navbar: React.FC = () => {
         <div className="container-custom flex justify-between items-center">
           <Link to="/" className="flex items-center">
             <img 
-              src="/lovable-uploads/f542118f-790b-4c24-bf79-c5ae84bc7833.png" 
+              src={`${import.meta.env.BASE_URL}lovable-uploads/f542118f-790b-4c24-bf79-c5ae84bc7833.png`} 
               alt="Aluminati Logo" 
               className="h-12 md:h-14 lg:h-16 w-auto object-contain"
             />

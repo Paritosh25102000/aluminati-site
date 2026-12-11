@@ -20,10 +20,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iimb-1',
     name: 'Akansha Chachra',
-    photo: '/lovable-uploads/4f42a3e3-c4b2-4284-b3fa-433c7b04bd5d.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/4f42a3e3-c4b2-4284-b3fa-433c7b04bd5d.png`,
     college: 'Indian Institute of Management Bangalore',
     collegeId: 'iimb',
-    collegeLogo: '/lovable-uploads/IIMB.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/IIMB.png`,
     role: 'Management Trainee @ HUL',
     pdfPages: [
       `<h2>Akansha Chachra</h2>
@@ -42,10 +42,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iimv-1',
     name: 'Tamanna Mankotia',
-    photo: '/lovable-uploads/ae1f2802-86cc-49c4-be59-15436154809e.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/ae1f2802-86cc-49c4-be59-15436154809e.png`,
     college: 'Indian Institute of Management Visakhapatnam',
     collegeId: 'iimv',
-    collegeLogo: '/lovable-uploads/IIMV.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/IIMV.png`,
     role: 'Management Trainee @ Havells',
     pdfPages: [
       `<h2>Tamanna Mankotia</h2>
@@ -60,10 +60,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iiml-1',
     name: 'Tanya Bahl',
-    photo: '/lovable-uploads/cc0ecc8d-579c-4d8d-a79b-e5f958f80ad4.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/cc0ecc8d-579c-4d8d-a79b-e5f958f80ad4.png`,
     college: 'Indian Institute of Management Lucknow',
     collegeId: 'iiml',
-    collegeLogo: '/lovable-uploads/IIML.jpeg',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/IIML.jpeg`,
     role: 'Management Trainee @ HUL',
     pdfPages: [
       `<h2>Tanya Bahl</h2>
@@ -78,10 +78,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iima-1',
     name: 'Kislaya',
-    photo: '/lovable-uploads/cff2b7b9-8029-4cb6-9e06-d2abe12e4fa8.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/cff2b7b9-8029-4cb6-9e06-d2abe12e4fa8.png`,
     college: 'Indian Institute of Management Ahmedabad',
     collegeId: 'iima',
-    collegeLogo: '/lovable-uploads/33a1d3a5-bb6e-41be-9072-475d1eb4b01d.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/33a1d3a5-bb6e-41be-9072-475d1eb4b01d.png`,
     role: 'Management Trainee @ TAS',
     pdfPages: [
       `<h2>Kislaya</h2>
@@ -96,10 +96,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'mit-wpu-1',
     name: 'Nandini Joshi',
-    photo: '/lovable-uploads/22ae1ef7-28a9-43ca-9a02-66f56124d5c0.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/22ae1ef7-28a9-43ca-9a02-66f56124d5c0.png`,
     college: 'MIT World Peace University',
     collegeId: 'mit-wpu',
-    collegeLogo: '/lovable-uploads/31c1b677-22fe-42ef-9470-3ef1c2499ded.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/31c1b677-22fe-42ef-9470-3ef1c2499ded.png`,
     role: 'Consultant Finance Transformation @ Deloitte',
     pdfPages: [
       `<h2>Nandini Joshi</h2>
@@ -114,10 +114,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iit-madras-1',
     name: 'Siddhi Pitale',
-    photo: '/lovable-uploads/c61373c0-43e4-4ca8-b69c-aad542c4e42d.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/c61373c0-43e4-4ca8-b69c-aad542c4e42d.png`,
     college: 'Indian Institute of Technology Madras',
     collegeId: 'iit-madras',
-    collegeLogo: '/lovable-uploads/321ff51e-40af-47d5-aada-528a14860549.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/321ff51e-40af-47d5-aada-528a14860549.png`,
     role: 'Data Science Consultant @ Deloitte',
     pdfPages: [
       `<h2>Siddhi Pitale</h2>
@@ -132,10 +132,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iimk-1',
     name: 'Anshu Chowdhary',
-    photo: '/lovable-uploads/dd3a901a-e978-45ce-b774-2164b5c7cd42.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/dd3a901a-e978-45ce-b774-2164b5c7cd42.png`,
     college: 'Indian Institute of Management Kozhikode',
     collegeId: 'iimk',
-    collegeLogo: '/lovable-uploads/7ed903e3-15e4-4868-992f-6ca437694aeb.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/7ed903e3-15e4-4868-992f-6ca437694aeb.png`,
     role: 'Product Manager @ HDFC',
     pdfPages: [
       `<h2>Anshu Chowdhary</h2>
@@ -150,10 +150,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'nmims-1',
     name: 'Aditi Banerjee',
-    photo: '/lovable-uploads/e7b47fd5-761b-4199-aa35-06b7a9fef046.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/e7b47fd5-761b-4199-aa35-06b7a9fef046.png`,
     college: 'Narsee Monjee Institute of Management Studies',
     collegeId: 'nmims',
-    collegeLogo: '/lovable-uploads/1308281c-1856-4a18-8eef-a232f3f8d1de.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/1308281c-1856-4a18-8eef-a232f3f8d1de.png`,
     role: 'Associate Consultant @ Auronova Consulting',
     pdfPages: [
       `<h2>Aditi Banerjee</h2>
@@ -168,10 +168,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'ramjas-1',
     name: 'Vansh Kumar Sharma',
-    photo: '/lovable-uploads/5c7ad43e-1cb6-41aa-b4a6-18dd205c92fc.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/5c7ad43e-1cb6-41aa-b4a6-18dd205c92fc.png`,
     college: 'Ramjas College, University of Delhi',
     collegeId: 'ramjas',
-    collegeLogo: '/lovable-uploads/6dd607bb-d181-485d-9834-29a6698b6d3c.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/6dd607bb-d181-485d-9834-29a6698b6d3c.png`,
     role: 'Analyst @ AON',
     pdfPages: [
       `<h2>Vansh Kumar Sharma</h2>
@@ -186,10 +186,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'spjimr-1',
     name: 'Prince Bothara',
-    photo: '/lovable-uploads/9964c1ae-be68-4996-bc64-0320b1b858be.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/9964c1ae-be68-4996-bc64-0320b1b858be.png`,
     college: 'S.P. Jain Institute of Management and Research',
     collegeId: 'spjimr',
-    collegeLogo: '/lovable-uploads/dff80787-4200-4441-ace0-dd5731cd0a23.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/dff80787-4200-4441-ace0-dd5731cd0a23.png`,
     role: 'Management Trainee @ Godrej Properties',
     pdfPages: [
       `<h2>Prince Bothara</h2>
@@ -204,10 +204,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'mdi-1',
     name: 'Mehak Rathi',
-    photo: '/lovable-uploads/8395b746-c7c4-4b99-8c13-381da818eb8f.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/8395b746-c7c4-4b99-8c13-381da818eb8f.png`,
     college: 'Management Development Institute',
     collegeId: 'mdi',
-    collegeLogo: '/lovable-uploads/MDI.jpeg',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/MDI.jpeg`,
     role: 'Management Trainee @ Amazon',
     pdfPages: [
       `<h2>Mehak Rathi</h2>
@@ -222,10 +222,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'nit-surathkal-1',
     name: 'Kedar Joshi',
-    photo: '/lovable-uploads/f6329f25-1375-41ca-8331-b3e438c41f9f.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/f6329f25-1375-41ca-8331-b3e438c41f9f.png`,
     college: 'National Institute of Technology Karnataka',
     collegeId: 'nit-surathkal',
-    collegeLogo: '/lovable-uploads/NIT.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/NIT.png`,
     role: 'CTO @ Carbine Systems',
     pdfPages: [
       `<h2>Kedar Joshi</h2>
@@ -240,10 +240,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'isb-1',
     name: 'Saksham Bhatia',
-    photo: '/lovable-uploads/995f43b7-f6ea-4665-9384-96209126f33b.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/995f43b7-f6ea-4665-9384-96209126f33b.png`,
     college: 'Indian School of Business',
     collegeId: 'isb',
-    collegeLogo: '/lovable-uploads/dc3aa30f-234f-40f9-999c-44fc35085fef.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/dc3aa30f-234f-40f9-999c-44fc35085fef.png`,
     role: 'Consultant @ McKinsey & Company',
     pdfPages: [
       `<h2>Saksham Bhatia</h2>
@@ -258,10 +258,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'xlri-1',
     name: 'Mansi Tyagi',
-    photo: '/lovable-uploads/110bca40-f3c3-4aa9-9089-e59c4ad41a1e.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/110bca40-f3c3-4aa9-9089-e59c4ad41a1e.png`,
     college: 'Xavier School of Management',
     collegeId: 'xlri',
-    collegeLogo: '/lovable-uploads/XLRI.jpeg',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/XLRI.jpeg`,
     role: 'Management Trainee @ Deutsche Bank',
     pdfPages: [
       `<h2>Mansi Tyagi</h2>
@@ -276,10 +276,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'iisc-1',
     name: 'Rohit Saini',
-    photo: '/lovable-uploads/d534377b-1cbf-4b7b-a728-216aad678950.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/d534377b-1cbf-4b7b-a728-216aad678950.png`,
     college: 'Indian Institute of Science',
     collegeId: 'iisc',
-    collegeLogo: '/lovable-uploads/77138a05-5c94-4364-84cc-881919229d8f.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/77138a05-5c94-4364-84cc-881919229d8f.png`,
     role: 'Senior AVP @ Wells Fargo',
     pdfPages: [
       `<h2>Rohit Saini</h2>
@@ -295,10 +295,10 @@ const allAlumni: Alumnus[] = [
   {
     id: 'columbia-1',
     name: 'Abhik Biswas',
-    photo: '/lovable-uploads/4325c344-8dc1-49ad-a543-23d583972d08.png',
+    photo: `${import.meta.env.BASE_URL}lovable-uploads/4325c344-8dc1-49ad-a543-23d583972d08.png`,
     college: 'Columbia University',
     collegeId: 'columbia',
-    collegeLogo: '/lovable-uploads/859ba86b-a26d-4c6c-a32b-cd8bb46cac73.png',
+    collegeLogo: `${import.meta.env.BASE_URL}lovable-uploads/859ba86b-a26d-4c6c-a32b-cd8bb46cac73.png`,
     role: 'Senior Data Scientist @ Prudential Financial',
     pdfPages: [
       `<h2>Abhik Biswas</h2>
