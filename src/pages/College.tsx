@@ -1,6 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
+import SiteFooter from '../components/SiteFooter';
 import AlumniCard from '../components/AlumniCard';
 import { ArrowLeft } from 'lucide-react';
 
@@ -304,16 +305,12 @@ const College: React.FC = () => {
     return (
       <div className="min-h-screen flex flex-col">
         <Navbar />
-        <div className="container-custom flex-grow flex items-center justify-center">
-          <div className="text-center">
-            <h1 className="text-4xl font-serif mb-6">College Not Found</h1>
-            <p className="mb-8">Sorry, we couldn't find the college you're looking for.</p>
-            <Link to="/" className="inline-flex items-center text-primary hover:underline">
-              <ArrowLeft className="mr-2 h-4 w-4" />
-              Back to Home
-            </Link>
-          </div>
-        </div>
+        <main className="flex-grow wrap pt-[clamp(3rem,8vw,6rem)] pb-16">
+          <p className="label">College not found</p>
+          <h1 className="mt-3 text-[clamp(2.6rem,6vw,4.5rem)] leading-[1.05]">We couldn&rsquo;t find that college.</h1>
+          <p className="mt-6"><Link to="/" className="ln-strong">Back to the alumni stories</Link></p>
+        </main>
+        <SiteFooter />
       </div>
     );
   }
@@ -321,56 +318,41 @@ const College: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
-      
-      <div className="container-custom flex-grow">
-        <div className="py-16">
-          <Link to="/" className="inline-flex items-center text-primary hover:underline mb-8">
-            <ArrowLeft className="mr-2 h-4 w-4" />
-            Back to Home
+      <main className="flex-grow">
+        <section className="wrap pt-[clamp(2rem,5vw,4rem)] pb-[clamp(3rem,6vw,4.5rem)]" aria-labelledby="college-h">
+          <Link to="/" className="meta inline-flex items-center gap-2 no-underline hover:text-[color:var(--brand)] transition-colors">
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            All alumni
           </Link>
-          
-          <div className="flex flex-col md:flex-row items-start md:items-center gap-6 mb-12">
-            <div className="w-20 h-20 bg-white rounded-full p-2 shadow-sm flex items-center justify-center">
-              <img 
-                src={collegeInfo.logo} 
-                alt={`${collegeInfo.name} Logo`} 
-                className="max-w-full max-h-full object-contain"
-              />
+          <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-6">
+            <div className="w-20 h-20 shrink-0 rounded-full bg-white p-2 flex items-center justify-center">
+              <img src={collegeInfo.logo} alt={`${collegeInfo.name} logo`} className="max-w-full max-h-full object-contain" />
             </div>
             <div>
-              <h1 className="text-4xl md:text-5xl font-serif">{collegeInfo.name}</h1>
-              <p className="text-gray-600 mt-2">{collegeInfo.location}</p>
+              <h1 id="college-h" className="text-[clamp(2.2rem,5vw,3.75rem)] leading-[1.05] tracking-[-0.015em]">{collegeInfo.name}</h1>
+              <p className="meta mt-2">{collegeInfo.location}</p>
             </div>
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
-            <div>
-              <h2 className="text-2xl font-serif mb-4">About</h2>
-              <p className="text-gray-700 mb-6">{collegeInfo.description}</p>
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <h3 className="text-sm font-medium text-gray-500">Established</h3>
-                  <p>{collegeInfo.established}</p>
-                </div>
-                <div>
-                  <h3 className="text-sm font-medium text-gray-500">Website</h3>
-                  <a 
-                    href={collegeInfo.website} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="text-primary hover:underline"
-                  >
-                    Visit Website
-                  </a>
-                </div>
-              </div>
-            </div>
+          <div className="prose-ed mt-10">
+            <p>{collegeInfo.description}</p>
           </div>
-          
-          <h2 className="text-2xl font-serif mb-8">Notable Alumni</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+          <dl className="mt-8 grid grid-cols-2 gap-6 max-w-md">
+            <div className="border-t hairline pt-3">
+              <dt className="meta">Established</dt>
+              <dd className="mt-1">{collegeInfo.established}</dd>
+            </div>
+            <div className="border-t hairline pt-3">
+              <dt className="meta">Website</dt>
+              <dd className="mt-1"><a href={collegeInfo.website} target="_blank" rel="noopener noreferrer" className="ln">Visit website</a></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section className="wrap section" aria-labelledby="alumni-h">
+          <h2 id="alumni-h" className="label mb-8">Alumni from {collegeInfo.name}</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-6 gap-y-12">
             {collegeInfo.alumni.map(alum => (
-              <AlumniCard 
+              <AlumniCard
                 key={alum.id}
                 id={alum.id}
                 name={alum.name}
@@ -383,8 +365,9 @@ const College: React.FC = () => {
               />
             ))}
           </div>
-        </div>
-      </div>
+        </section>
+      </main>
+      <SiteFooter />
     </div>
   );
 };

@@ -68,9 +68,9 @@ Best regards`);
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
-      <DialogContent className="sm:max-w-md">
+      <DialogContent className="sm:max-w-md font-sans">
         <DialogHeader>
-          <DialogTitle className="text-xl font-serif">Recommend an Alumni</DialogTitle>
+          <DialogTitle className="text-2xl font-serif font-normal">Recommend an alum</DialogTitle>
         </DialogHeader>
         
         <form onSubmit={handleSubmit} className="space-y-4">

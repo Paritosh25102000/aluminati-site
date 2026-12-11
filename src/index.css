@@ -1,101 +1,128 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* Design tokens shared with paritosh25102000.github.io: warm dark by default, light on toggle. */
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 0%;
+    --paper: #161310;
+    --ink: #f3efe8;
+    --muted-ink: #a39b8d;
+    --rule: #3a342c;
+    --brand: #e8764f;
+    --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Inter Tight', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+    --edge: clamp(1.25rem, 4vw, 3rem);
 
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 0%;
+    /* shadcn/ui tokens mapped onto the same palette (HSL triplets) */
+    --background: 30 16% 7%;
+    --foreground: 37 33% 93%;
+    --card: 30 16% 7%;
+    --card-foreground: 37 33% 93%;
+    --popover: 30 14% 10%;
+    --popover-foreground: 37 33% 93%;
+    --primary: 37 33% 93%;
+    --primary-foreground: 30 16% 7%;
+    --secondary: 30 12% 14%;
+    --secondary-foreground: 37 33% 93%;
+    --muted: 30 12% 14%;
+    --muted-foreground: 38 10% 60%;
+    --accent: 30 12% 14%;
+    --accent-foreground: 37 33% 93%;
+    --destructive: 12 70% 55%;
+    --destructive-foreground: 37 33% 93%;
+    --border: 34 14% 20%;
+    --input: 34 14% 24%;
+    --ring: 15 77% 61%;
+    --radius: 0.125rem;
+    color-scheme: dark;
+  }
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 0%;
+  :root[data-theme='light'] {
+    --paper: #f4f0e8;
+    --ink: #1a1814;
+    --muted-ink: #5f594f;
+    --rule: rgba(26, 24, 20, 0.22);
+    --brand: #a83c24;
 
-    --primary: 0 0% 0%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 0 0% 96%;
-    --secondary-foreground: 0 0% 0%;
-
-    --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 45%;
-
-    --accent: 0 0% 96%;
-    --accent-foreground: 0 0% 0%;
-
-    --destructive: 0 0% 0%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 0 0% 89%;
-    --input: 0 0% 89%;
-    --ring: 0 0% 0%;
-
-    --radius: 0.5rem;
+    --background: 40 33% 93%;
+    --foreground: 40 13% 9%;
+    --card: 40 33% 93%;
+    --card-foreground: 40 13% 9%;
+    --popover: 40 33% 96%;
+    --popover-foreground: 40 13% 9%;
+    --primary: 40 13% 9%;
+    --primary-foreground: 40 33% 93%;
+    --secondary: 40 20% 88%;
+    --secondary-foreground: 40 13% 9%;
+    --muted: 40 20% 88%;
+    --muted-foreground: 38 9% 34%;
+    --accent: 40 20% 88%;
+    --accent-foreground: 40 13% 9%;
+    --border: 40 8% 72%;
+    --input: 40 8% 66%;
+    --ring: 11 65% 40%;
+    color-scheme: light;
   }
 
   * {
     @apply border-border;
   }
 
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
   body {
-    @apply text-foreground;
-    font-feature-settings: "ss01";
-    font-family: 'Inter', sans-serif;
-    background: white;
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    line-height: 1.5;
+    font-feature-settings: 'kern', 'liga';
+    -webkit-font-smoothing: antialiased;
   }
 
   h1, h2, h3, h4, .serif {
-    font-family: 'Playfair Display', serif;
+    font-family: var(--font-serif);
+    font-weight: 400;
   }
+
+  a { color: inherit; }
+  ::selection { background: var(--ink); color: var(--paper); }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
 }
 
 @layer components {
-  .container-custom {
-    @apply max-w-[1400px] mx-auto px-4 md:px-6 lg:px-8;
-  }
-  
-  .college-link {
-    @apply inline-block relative overflow-hidden;
-  }
-  
-  .college-link::after {
-    content: '';
-    @apply absolute bottom-0 left-0 w-0 h-0.5 bg-foreground transition-all duration-300;
-  }
-  
-  .college-link:hover::after {
-    @apply w-full;
-  }
+  /* layout */
+  .wrap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: var(--edge); }
+  .container-custom { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: var(--edge); }
+  .section { padding-block: clamp(2.5rem, 5vw, 4rem) clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--rule); }
 
-  .alum-modal-backdrop {
-    @apply backdrop-blur-sm bg-background/30;
-  }
+  /* type */
+  .label { font-family: var(--font-mono); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted-ink); }
+  .meta { font-family: var(--font-sans); font-size: .875rem; color: var(--muted-ink); }
+  .display { font-size: clamp(1.6rem, 3.2vw, 2.4rem); line-height: 1.15; letter-spacing: -.012em; }
+  .lede { font-style: italic; font-size: clamp(1.6rem, 3.2vw, 2.4rem); line-height: 1.15; letter-spacing: -.012em; text-wrap: balance; }
+  .prose-ed { max-width: 34em; }
+  .prose-ed p + p { margin-top: 1em; }
+
+  /* links: hairline underline that turns accent on hover, like the portfolio */
+  .ln { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; text-decoration-color: var(--rule); transition: color .15s; }
+  .ln:hover { color: var(--brand); text-decoration-color: currentColor; }
+  .ln-strong { font-weight: 700; font-style: italic; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  .ln-strong:hover { color: var(--brand); }
+
+  .hairline { border-color: var(--rule); }
+  .muted-ink { color: var(--muted-ink); }
+  .brand-ink { color: var(--brand); }
 }
 
 @layer utilities {
-  .fade-in {
-    animation: fadeIn 1s ease-in;
-  }
-  
-  @keyframes fadeIn {
-    0% { opacity: 0; }
-    100% { opacity: 1; }
-  }
+  .fade-in { animation: fadeIn .8s ease-out both; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .fade-in { animation: none; } html { scroll-behavior: auto; } }
 
-  .line-clamp-1 {
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 1;
-  }
-
-  .line-clamp-2 {
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-  }
+  .line-clamp-1 { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
+  .line-clamp-2 { overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 }

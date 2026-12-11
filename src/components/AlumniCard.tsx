@@ -1,7 +1,5 @@
 import React, { useState, useMemo, useCallback } from 'react';
-import { AspectRatio } from './ui/aspect-ratio';
 import AlumImageModal from './AlumImageModal';
-import { Card, CardContent } from './ui/card';
 import { Avatar, AvatarImage, AvatarFallback } from './ui/avatar';
 
 interface AlumniCardProps {
@@ -130,53 +128,33 @@ const AlumniCard: React.FC<AlumniCardProps> = ({
 
   return (
     <>
-      <Card 
-        className="overflow-hidden shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer group h-full bg-white"
+      <button
+        type="button"
         onClick={handleCardClick}
-        style={{ transform: 'translateZ(0)' }}
+        className="group block w-full text-left"
+        aria-label={`Read ${name}'s story`}
       >
-        <AspectRatio ratio={3/4} className="bg-white h-full">
-          <div className="relative h-full flex flex-col">
-            {/* College logo badge - optimized sizes */}
-            <div className="absolute top-2 md:top-3 right-2 md:right-3 z-10">
-              <Avatar className="w-6 h-6 md:w-8 md:h-8 lg:w-9 lg:h-9 border-2 border-white shadow-sm">
-                <AvatarImage 
-                  src={collegeLogo} 
-                  alt={`${college} Logo`} 
-                  className="object-cover"
-                  loading="lazy"
-                />
-                <AvatarFallback className="bg-white text-xs">
-                  {collegeShortName.substring(0, 2)}
-                </AvatarFallback>
-              </Avatar>
-            </div>
-            
-            {/* Photo - optimized loading */}
-            <div className="h-[65%] overflow-hidden">
-              <img 
-                src={photo} 
-                alt={name} 
-                loading="lazy"
-                decoding="async"
-                className="w-full h-full object-cover transform transition-transform duration-300 will-change-transform group-hover:scale-105"
-                style={{ 
-                  contentVisibility: 'auto'
-                }}
-              />
-            </div>
-            
-            {/* Info section - optimized mobile spacing */}
-            <div className="h-[35%] p-2 md:p-3 lg:p-4 flex flex-col justify-between flex-grow relative z-1 bg-white">
-              <div>
-                <h3 className="text-sm md:text-base lg:text-lg font-serif font-medium line-clamp-1 text-gray-900 mb-1">{name}</h3>
-                <p className="text-xs md:text-sm text-gray-600 line-clamp-2 mb-1 md:mb-2">{college}</p>
-              </div>
-              <p className="text-xs md:text-sm font-medium line-clamp-2 text-gray-900">{role}</p>
-            </div>
-          </div>
-        </AspectRatio>
-      </Card>
+        <div className="relative aspect-[4/5] overflow-hidden bg-[color:var(--rule)]">
+          <img
+            src={photo}
+            alt={name}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+          />
+          <Avatar className="absolute top-3 right-3 w-9 h-9 border-0 bg-white">
+            <AvatarImage src={collegeLogo} alt={`${college} logo`} className="object-cover" loading="lazy" />
+            <AvatarFallback className="bg-white text-black font-mono text-[10px]">
+              {collegeShortName.substring(0, 2)}
+            </AvatarFallback>
+          </Avatar>
+        </div>
+        <div className="pt-4">
+          <h3 className="text-[1.375rem] leading-tight transition-colors group-hover:text-[color:var(--brand)] line-clamp-1">{name}</h3>
+          <p className="meta mt-1 line-clamp-1">{college}</p>
+          <p className="font-sans text-sm mt-2 line-clamp-2">{role}</p>
+        </div>
+      </button>
 
       <AlumImageModal 
         isOpen={isModalOpen}

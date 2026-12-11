@@ -104,17 +104,18 @@ const AlumImageModal: React.FC<AlumImageModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center">
       {/* Backdrop */}
       <div 
-        className="absolute inset-0 bg-black/80 backdrop-blur-sm"
+        className="absolute inset-0 bg-black/85 backdrop-blur-sm"
         onClick={onClose}
       />
       
       {/* Modal content - optimized mobile sizing */}
       <div className="relative z-10 w-full h-full max-w-3xl max-h-[90vh] mx-1 md:mx-4 flex items-center justify-center">
-        <div className="relative w-full h-full md:h-auto bg-white rounded-none md:rounded-lg overflow-hidden shadow-2xl">
+        <div className="relative w-full h-full md:h-auto bg-[color:var(--paper)] border hairline overflow-hidden">
           {/* Close button */}
           <button
             onClick={onClose}
-            className="absolute top-1 right-1 md:top-3 md:right-3 z-20 p-1.5 md:p-2 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+            aria-label="Close"
+            className="absolute top-1 right-1 md:top-3 md:right-3 z-20 p-1.5 md:p-2 bg-[color:var(--paper)] text-[color:var(--ink)] border hairline rounded-full hover:text-[color:var(--brand)] transition-colors"
           >
             <X size={16} className="md:w-5 md:h-5" />
           </button>
@@ -124,13 +125,15 @@ const AlumImageModal: React.FC<AlumImageModalProps> = ({
             <>
               <button
                 onClick={handlePrevious}
-                className="absolute left-1 md:left-3 top-1/2 -translate-y-1/2 z-20 p-1 md:p-1.5 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+                aria-label="Previous page"
+                className="absolute left-1 md:left-3 top-1/2 -translate-y-1/2 z-20 p-1 md:p-1.5 bg-[color:var(--paper)] text-[color:var(--ink)] border hairline rounded-full hover:text-[color:var(--brand)] transition-colors"
               >
                 <ChevronLeft size={16} className="md:w-5 md:h-5" />
               </button>
               <button
                 onClick={handleNext}
-                className="absolute right-1 md:right-3 top-1/2 -translate-y-1/2 z-20 p-1 md:p-1.5 bg-white/90 hover:bg-white rounded-full shadow-lg transition-colors"
+                aria-label="Next page"
+                className="absolute right-1 md:right-3 top-1/2 -translate-y-1/2 z-20 p-1 md:p-1.5 bg-[color:var(--paper)] text-[color:var(--ink)] border hairline rounded-full hover:text-[color:var(--brand)] transition-colors"
               >
                 <ChevronRight size={16} className="md:w-5 md:h-5" />
               </button>
@@ -138,7 +141,7 @@ const AlumImageModal: React.FC<AlumImageModalProps> = ({
           )}
 
           {/* Image container - optimized for mobile with better aspect ratio */}
-          <div className="w-full h-full md:h-[75vh] flex items-center justify-center bg-gray-50">
+          <div className="w-full h-full md:h-[75vh] flex items-center justify-center bg-[color:var(--paper)]">
             {imageLoaded[currentImageIndex] ? (
               <img
                 src={images[currentImageIndex]}
@@ -149,14 +152,14 @@ const AlumImageModal: React.FC<AlumImageModalProps> = ({
               />
             ) : (
               <div className="w-full h-full flex items-center justify-center">
-                <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-gray-900"></div>
+                <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-[color:var(--ink)]"></div>
               </div>
             )}
           </div>
 
           {/* Image counter - optimized mobile positioning */}
           {images.length > 1 && (
-            <div className="absolute bottom-1 md:bottom-3 left-1/2 -translate-x-1/2 bg-black/70 text-white px-2 md:px-3 py-1 rounded-full text-xs md:text-sm">
+            <div className="absolute bottom-1 md:bottom-3 left-1/2 -translate-x-1/2 bg-[color:var(--paper)] text-[color:var(--ink)] border hairline px-3 py-1 rounded-full font-mono text-xs">
               {currentImageIndex + 1} / {images.length}
             </div>
           )}
